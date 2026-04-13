@@ -1,0 +1,708 @@
+Order_ID,Product_Name,Brand,Category,Unit_Price,Quantity_Sold,Total_Sales,Customer_Rating,Payment_Method,City,Warranty_Status,Stock_Available,Manufacture_Date,Supplier_ID,Discount_Applied
+O1000,Washing Machine,Hp,Electronics,2941.07,3,8823.21,1,Online,Jakarta,Yes,30,9/21/2022,S941,No
+O1001,Tv,Lg,Home Appliance,363.59,4,1454.36,2.5,Card,Jakarta,Yes,44,10/31/2021,S549,No
+O1002,Laptop,Samsung,Electronics,447.62,3,1342.86,2.9,Cash,Jakarta,No,7,7/6/2024,S206,Yes
+O1003,Washing Machine,Lg,Home Appliance,1383.73,10,13837.3,3.5,Cash,Singapore,No,55,10/6/2023,S991,No
+O1004,Microwave Oven,Hp,Home Appliance,1128.25,7,7897.75,3.8,Online,Chennai,Yes,66,8/22/2022,S868,Yes
+O1005,Tablet,Panasonic,Electronics,840.8,1,840.8,1.8,Card,Kuala Lumpur,Yes,19,11/15/2025,S130,Yes
+O1006,Washing Machine,Samsung,,2654.61,9,23891.49,3.3,Online,Kuala Lumpur,Yes,38,12/5/2024,S477,Yes
+O1007,Tv,Dell,Electronics,2584.11,7,18088.77,3.4,Online,Jakarta,Yes,62,9/15/2022,S752,No
+O1008,Microwave Oven,Panasonic,Electronics,2117.75,10,21177.5,1.4,Card,Mumbai,Yes,91,9/7/2020,S268,No
+O1009,Laptop,Dell,Electronics,1876.89,1,1876.89,2.4,Card,Kuala Lumpur,No,89,2/12/2021,S630,No
+O1010,Laptop,Panasonic,Home Appliance,1496.85,10,14968.5,2.91973466,Cash,Chennai,Yes,47,7/16/2024,S276,Yes
+O1011,Laptop,Sony,Home Appliance,595.33,7,4167.31,1.8,Card,Mumbai,Yes,47,11/7/2023,S117,Yes
+O1012,Tablet,Sony,Electronics,989.12,4,3956.48,1.7,Cash,Mumbai,Yes,53,9/15/2021,S204,No
+O1013,Mobile,Dell,Electronics,2339.17,6,14035.02,1.4,Card,Kuala Lumpur,Yes,18,10/13/2024,S339,Yes
+O1014,Tablet,Samsung,Home Appliance,1186.03,5,5930.15,1.3,Online,Chennai,Yes,58,4/1/2023,S603,No
+O1015,Laptop,Dell,Electronics,1855.49,9,16699.41,4.9,Card,Singapore,No,95,9/14/2021,S513,Yes
+O1016,Washing Machine,Apple,,832.45,9,7492.05,1.1,Cash,Chennai,Yes,95,5/2/2022,S901,Yes
+O1017,Washing Machine,Apple,Home Appliance,2571.33,7,17999.31,3,Cash,Singapore,Yes,97,2/5/2025,S421,Yes
+O1018,Microwave Oven,Sony,Home Appliance,2361.81,2,4723.62,3.4,Cash,Jakarta,No,88,5/27/2023,S545,Yes
+O1019,Washing Machine,Panasonic,Home Appliance,1752.46,9,15772.14,4,Cash,Singapore,Yes,47,10/1/2020,S349,No
+O1020,Tv,Panasonic,Electronics,285.56,10,2855.6,1.7,Card,Chennai,Yes,21,10/17/2023,S530,No
+O1021,Washing Machine,Dell,Electronics,2469.7,2,4939.4,2.8,Card,Kuala Lumpur,No,13,8/17/2025,S415,Yes
+O1022,Tablet,Lg,Home Appliance,1466.38,6,8798.28,2.8,Online,Jakarta,Yes,58,7/6/2025,S685,Yes
+O1023,Laptop,Hp,Electronics,1216.43,4,4865.72,4.9,Online,Jakarta,No,12,1/29/2025,S203,No
+O1024,Mobile,Samsung,Electronics,1715.03,3,5145.09,3.9,Online,Jakarta,Yes,28,10/14/2025,S838,No
+O1025,Washing Machine,Samsung,Home Appliance,1340.84,1,1340.84,2.4,Cash,Singapore,Yes,79,11/7/2025,S732,Yes
+O1026,Tablet,Dell,Electronics,1233.47,9,11101.23,3.3,Online,Singapore,Yes,59,4/12/2021,S910,No
+O1027,Mobile,Samsung,Home Appliance,893.65,2,1787.3,3.6,Card,Singapore,Yes,44,8/25/2022,S648,Yes
+O1028,Microwave Oven,Apple,Home Appliance,720.11,8,5760.88,4.7,Cash,Jakarta,Yes,8,3/31/2020,S758,Yes
+O1029,Laptop,Apple,,264.05,4,1056.2,3.3,Online,Chennai,Yes,87,7/13/2025,S257,No
+O1030,Mobile,Sony,Electronics,573.2,3,1719.6,4.7,Online,Mumbai,No,14,6/26/2021,S667,No
+O1031,Mobile,Apple,Home Appliance,2943.31,7,20603.17,1,Card,Singapore,Yes,46,4/21/2024,S609,No
+O1032,Microwave Oven,Apple,Home Appliance,870.82,7,6095.74,1.7,Cash,Mumbai,No,66,10/16/2025,S102,No
+O1033,Microwave Oven,Apple,Electronics,1116.24,1,1116.24,3.3,Online,Kuala Lumpur,Yes,77,6/21/2022,S195,Yes
+O1034,Washing Machine,Apple,Home Appliance,2158.44,1,2158.44,1.8,Online,Singapore,No,87,3/12/2023,S372,No
+O1035,Tv,Apple,Electronics,2314.76,4,9259.04,3.1,Cash,Chennai,Yes,52,11/14/2025,S103,No
+O1036,Tv,Sony,Home Appliance,2679.04,5,13395.2,1.8,Cash,Chennai,No,6,3/27/2020,S548,No
+O1037,Laptop,Dell,Electronics,2812.08,6,16872.48,3.7,Card,Singapore,No,56,3/5/2023,S948,No
+O1038,Tablet,Dell,Electronics,1936.4,7,13554.8,4.3,Online,Kuala Lumpur,No,11,9/23/2022,S125,Yes
+O1039,Laptop,Panasonic,Home Appliance,545.02,6,3270.12,2.91973466,Online,Chennai,Yes,89,8/5/2025,S646,Yes
+O1040,Washing Machine,Sony,Electronics,2833.64,3,8500.92,4.8,Online,Singapore,No,52,11/15/2025,S258,No
+O1041,Tablet,Lg,,2263.45,2,4526.9,2,Card,Kuala Lumpur,Yes,50,4/28/2025,S902,No
+O1042,Tv,Panasonic,Electronics,1392.62,9,12533.58,1.6,Card,Jakarta,No,72,1/13/2020,S188,No
+O1043,Mobile,Samsung,Electronics,2605.15,3,7815.45,4.4,Card,Mumbai,No,70,10/3/2022,S805,Yes
+O1044,Microwave Oven,Lg,Home Appliance,2482.8,3,7448.4,1.7,Online,Singapore,Yes,38,9/4/2023,S196,No
+O1045,Tv,Hp,Home Appliance,1837.17,3,5511.51,2.6,Cash,Kuala Lumpur,Yes,85,2/15/2021,S368,No
+O1046,Tablet,Sony,Electronics,1984.43,6,11906.58,3.4,Card,Jakarta,No,5,8/9/2025,S504,No
+O1047,Laptop,Sony,Electronics,643.96,5,3219.8,1.9,Online,Singapore,Yes,51,1/3/2021,S706,No
+O1048,Microwave Oven,Dell,Electronics,2671.72,6,16030.32,2.1,Card,Mumbai,Yes,24,12/29/2021,S170,Yes
+O1049,Laptop,Panasonic,Electronics,184.56,2,369.12,2.91973466,Online,Chennai,Yes,87,8/20/2023,S678,Yes
+O1050,Laptop,Dell,Electronics,2219.17,4,8876.68,4.6,Cash,Chennai,Yes,75,4/22/2021,S592,No
+O1051,Laptop,Hp,Home Appliance,1184.35,2,2368.7,2.91973466,Card,Singapore,No,25,12/15/2023,S398,Yes
+O1052,Microwave Oven,Apple,Electronics,1059.57,8,8476.56,2.5,Cash,Jakarta,Yes,20,3/15/2024,S336,Yes
+O1053,Mobile,Apple,,459.36,3,1378.08,4.1,Card,Singapore,No,18,5/24/2024,S474,Yes
+O1054,Laptop,Panasonic,Home Appliance,739.65,4,2958.6,2.91973466,Cash,Chennai,Yes,25,6/26/2023,S568,No
+O1055,Tv,Panasonic,Home Appliance,2127.15,9,19144.35,4.2,Card,Kuala Lumpur,Yes,29,6/28/2021,S789,No
+O1056,Washing Machine,Samsung,Electronics,2792.08,4,11168.32,3.6,Online,Kuala Lumpur,Yes,19,11/25/2024,S725,No
+O1057,Microwave Oven,Dell,Home Appliance,2567.02,7,17969.14,2.91973466,Cash,Kuala Lumpur,Yes,9,2/5/2020,S769,Yes
+O1058,Tv,Sony,Home Appliance,2049,5,10245,1.8,Cash,Jakarta,No,73,9/21/2021,S907,Yes
+O1059,Tv,Lg,Home Appliance,2964.34,3,8893.02,2.2,Card,Mumbai,No,89,6/4/2024,S665,Yes
+O1060,Washing Machine,Samsung,Home Appliance,1121.39,2,2242.78,3.5,Online,Kuala Lumpur,Yes,82,12/14/2021,S945,Yes
+O1061,Washing Machine,Lg,Home Appliance,1739.55,2,3479.1,1.1,Online,Jakarta,Yes,0,2/15/2024,S490,Yes
+O1062,Mobile,Hp,Home Appliance,598.17,8,4785.36,3.5,Card,Kuala Lumpur,No,26,5/24/2025,S989,No
+O1063,Laptop,Panasonic,Home Appliance,701.14,5,3505.7,2.91973466,Cash,Chennai,Yes,79,7/22/2020,S217,No
+O1064,Tv,Apple,Home Appliance,651.4,10,6514,1.1,Online,Chennai,No,60,9/24/2020,S924,Yes
+O1065,Laptop,Panasonic,Home Appliance,1805.04,9,16245.36,2.91973466,Online,Chennai,Yes,68,10/3/2024,S250,No
+O1066,Washing Machine,Apple,Home Appliance,1707.04,5,8535.2,1.1,Card,Chennai,No,73,1/17/2022,S691,No
+O1067,Microwave Oven,Panasonic,Electronics,2922.18,6,17533.08,2.91973466,Cash,Chennai,No,21,2/10/2023,S600,No
+O1068,Tablet,Apple,,941.93,10,9419.3,2.3,Cash,Chennai,No,73,7/28/2023,S625,No
+O1069,Microwave Oven,Samsung,Home Appliance,1715.39,8,13723.12,4,Card,Jakarta,Yes,90,10/16/2020,S951,Yes
+O1070,Laptop,Lg,Electronics,620.92,5,3104.6,4.8,Cash,Kuala Lumpur,No,20,10/18/2025,S692,No
+O1071,Tablet,Dell,Home Appliance,646.95,9,5822.55,2.5,Cash,Kuala Lumpur,Yes,77,7/6/2021,S827,No
+O1072,Laptop,Panasonic,Electronics,2388.89,6,14333.34,2.91973466,Card,Chennai,Yes,46,6/19/2025,S921,Yes
+O1073,Washing Machine,Panasonic,Home Appliance,2357.73,8,18861.84,4.3,Cash,Mumbai,Yes,68,2/13/2023,S873,Yes
+O1074,Washing Machine,Lg,Electronics,2372.95,6,14237.7,3.7,Cash,Singapore,No,56,3/18/2021,S106,No
+O1075,Washing Machine,Panasonic,Electronics,2152.12,4,8608.48,3,Online,Kuala Lumpur,Yes,96,2/22/2024,S140,No
+O1076,Laptop,Sony,Electronics,1063.09,4,4252.36,2.91973466,Online,Kuala Lumpur,Yes,33,4/6/2021,S172,No
+O1077,Tablet,Sony,Electronics,723.34,1,723.34,4.6,Online,Kuala Lumpur,No,25,12/1/2021,S552,Yes
+O1078,Laptop,Panasonic,Home Appliance,2802.83,10,28028.3,2.91973466,Card,Chennai,Yes,60,9/15/2023,S873,Yes
+O1079,Mobile,Panasonic,Electronics,1819.7,7,12737.9,2.91973466,Cash,Mumbai,Yes,5,8/21/2020,S208,Yes
+O1080,Tv,Apple,Electronics,1560.42,4,6241.68,4.3,Card,Chennai,Yes,57,5/20/2023,S987,No
+O1081,Laptop,Panasonic,Home Appliance,2131.79,3,6395.37,2.91973466,Online,Chennai,Yes,83,12/4/2020,S371,No
+O1082,Mobile,Sony,Electronics,623.24,3,1869.72,4.6,Cash,Chennai,No,27,5/11/2024,S353,Yes
+O1083,Mobile,Lg,,1992.82,10,19928.2,4,Online,Jakarta,No,92,12/18/2022,S273,Yes
+O1084,Laptop,Panasonic,Home Appliance,2161.91,3,6485.73,2.91973466,Card,Chennai,Yes,35,5/15/2025,S337,No
+O1085,Tv,Dell,Electronics,1029.73,5,5148.65,3.2,Card,Mumbai,No,79,10/7/2023,S515,Yes
+O1086,Laptop,Panasonic,Electronics,668.49,2,1336.98,2.91973466,Online,Chennai,Yes,0,1/14/2021,S219,Yes
+O1087,Microwave Oven,Apple,Electronics,710.02,8,5680.16,1.1,Cash,Chennai,Yes,56,10/20/2020,S237,No
+O1088,Microwave Oven,Sony,Home Appliance,2021.37,7,14149.59,4.3,Card,Mumbai,No,68,3/12/2023,S893,Yes
+O1089,Tv,Lg,Home Appliance,1553.98,7,10877.86,4.2,Online,Jakarta,No,73,12/3/2024,S207,Yes
+O1090,Tablet,Lg,Electronics,890.85,7,6235.95,2.7,Cash,Jakarta,Yes,61,3/1/2024,S778,No
+O1091,Mobile,Panasonic,Home Appliance,871.34,7,6099.38,2.1,Cash,Jakarta,No,18,4/12/2022,S262,Yes
+O1092,Microwave Oven,Panasonic,Home Appliance,482.56,7,3377.92,1.8,Online,Mumbai,Yes,24,8/13/2023,S686,No
+O1093,Washing Machine,Dell,Electronics,677.87,3,2033.61,1.4,Card,Kuala Lumpur,Yes,99,10/19/2022,S104,No
+O1094,Laptop,Dell,Electronics,1166.79,2,2333.58,2.1,Cash,Singapore,No,15,10/13/2025,S332,No
+O1095,Microwave Oven,Sony,Electronics,757.95,1,757.95,2.2,Online,Jakarta,Yes,23,8/11/2024,S917,No
+O1096,Mobile,Lg,Electronics,1275.28,6,7651.68,2.5,Online,Chennai,No,34,10/24/2022,S583,Yes
+O1097,Laptop,Panasonic,Home Appliance,727.15,3,2181.45,2.91973466,Cash,Chennai,Yes,27,11/19/2023,S995,Yes
+O1098,Mobile,Lg,Home Appliance,1360.16,8,10881.28,2.3,Card,Kuala Lumpur,No,48,4/24/2025,S263,Yes
+O1099,Microwave Oven,Hp,Electronics,2027.59,10,20275.9,3.8,Cash,Chennai,Yes,93,3/1/2022,S110,Yes
+O1100,Laptop,Panasonic,Home Appliance,903.15,1,903.15,2.7,Online,Jakarta,No,16,7/16/2020,S193,Yes
+O1101,Laptop,Panasonic,Electronics,1130.49,10,11304.9,2.91973466,Cash,Chennai,Yes,33,9/12/2025,S970,Yes
+O1102,Mobile,Apple,Electronics,1411.3,7,9879.1,2.5,Card,Jakarta,Yes,62,7/24/2023,S528,No
+O1103,Tablet,Panasonic,Home Appliance,851.91,10,8519.1,3.1,Card,Kuala Lumpur,Yes,64,2/17/2023,S535,Yes
+O1104,Mobile,Hp,Electronics,2090.63,3,6271.89,4.2,Online,Jakarta,No,62,9/15/2024,S418,Yes
+O1105,Laptop,Dell,Home Appliance,2781.64,3,8344.92,3.5,Card,Singapore,No,26,5/20/2020,S474,No
+O1106,Microwave Oven,Panasonic,Home Appliance,2184.65,3,6553.95,1.9,Card,Jakarta,Yes,19,12/8/2022,S864,Yes
+O1107,Tv,Panasonic,Electronics,1893.04,3,5679.12,3.7,Card,Mumbai,No,39,10/9/2022,S671,Yes
+O1108,Mobile,Apple,Electronics,233.58,2,467.16,3.4,Card,Chennai,Yes,74,12/20/2022,S358,Yes
+O1109,Mobile,Panasonic,Home Appliance,306.87,3,920.61,2.5,Card,Chennai,Yes,46,3/26/2023,S275,No
+O1110,Laptop,Samsung,Electronics,1449.78,1,1449.78,2.6,Cash,Chennai,Yes,99,11/10/2022,S442,No
+O1111,Laptop,Lg,Electronics,1950.81,10,19508.1,4.9,Online,Kuala Lumpur,Yes,42,6/13/2020,S771,Yes
+O1112,Tablet,Apple,Electronics,2690.63,6,16143.78,2.2,Card,Jakarta,No,32,7/26/2021,S307,Yes
+O1113,Tv,Sony,Electronics,1838.22,9,16543.98,4.1,Card,Kuala Lumpur,No,2,10/30/2022,S670,Yes
+O1114,Tablet,Hp,Home Appliance,2904.91,4,11619.64,1.9,Cash,Chennai,No,52,5/20/2023,S510,No
+O1115,Tablet,Hp,Home Appliance,619.14,1,619.14,2.1,Card,Mumbai,No,72,12/30/2022,S688,No
+O1116,Mobile,Sony,Home Appliance,2867.22,2,5734.44,3.5,Card,Singapore,No,49,5/19/2022,S927,No
+O1117,Tv,Dell,Home Appliance,952.27,7,6665.89,4,Cash,Kuala Lumpur,Yes,31,2/14/2021,S668,No
+O1118,Laptop,Panasonic,Electronics,2199.87,6,13199.22,2.91973466,Card,Chennai,Yes,15,5/6/2020,S555,Yes
+O1119,Washing Machine,Apple,Home Appliance,2642.26,6,15853.56,3.2,Card,Singapore,Yes,39,3/27/2022,S457,Yes
+O1120,Laptop,Panasonic,Electronics,2593.3,8,20746.4,2.91973466,Card,Chennai,Yes,18,1/1/2021,S238,No
+O1121,Tablet,Dell,Home Appliance,961.61,7,6731.27,1.8,Card,Chennai,Yes,78,12/28/2021,S934,Yes
+O1122,Mobile,Apple,Home Appliance,500.61,6,3003.66,2.8,Cash,Kuala Lumpur,Yes,92,1/4/2024,S402,Yes
+O1123,Tablet,Apple,Home Appliance,567.42,7,3971.94,2.4,Card,Chennai,Yes,2,12/1/2020,S347,No
+O1124,Mobile,Hp,Home Appliance,458.53,8,3668.24,1.8,Cash,Mumbai,No,12,1/23/2023,S117,No
+O1125,Laptop,Panasonic,Electronics,1423.01,7,9961.07,2.7,Card,Singapore,No,75,7/8/2023,S739,Yes
+O1126,Washing Machine,Lg,Electronics,439.35,5,2196.75,3.4,Cash,Jakarta,No,83,8/6/2022,S348,No
+O1127,Microwave Oven,Panasonic,Home Appliance,2526.58,6,15159.48,2.6,Cash,Chennai,No,76,8/5/2020,S403,Yes
+O1128,Washing Machine,Panasonic,Electronics,809.59,1,809.59,3.5,Cash,Mumbai,Yes,71,3/16/2021,S737,No
+O1129,Tv,Dell,Home Appliance,1410.64,7,9874.48,4.8,Cash,Jakarta,No,15,12/11/2021,S558,No
+O1130,Laptop,Panasonic,Home Appliance,390.73,8,3125.84,4.8,Online,Mumbai,Yes,45,8/16/2020,S531,Yes
+O1131,Laptop,Panasonic,Electronics,1175.91,5,5879.55,2.91973466,Online,Chennai,Yes,62,1/17/2024,S998,Yes
+O1132,Mobile,Samsung,Home Appliance,1462.45,6,8774.7,1,Card,Singapore,No,98,3/18/2021,S611,No
+O1133,Laptop,Panasonic,Electronics,1361.32,6,8167.92,2.91973466,Online,Chennai,Yes,86,8/29/2021,S231,Yes
+O1134,Washing Machine,Dell,Electronics,494.58,7,3462.06,4.7,Card,Singapore,No,73,6/7/2023,S704,Yes
+O1135,Laptop,Panasonic,Electronics,535.08,2,1070.16,2.91973466,Cash,Chennai,Yes,35,6/3/2024,S900,Yes
+O1136,Microwave Oven,Panasonic,Home Appliance,2944.21,3,8832.63,4.7,Cash,Jakarta,Yes,49,10/15/2022,S271,No
+O1137,Microwave Oven,Panasonic,Electronics,1142.2,2,2284.4,1.5,Cash,Chennai,No,34,7/14/2025,S415,No
+O1138,Tablet,Hp,Electronics,914.55,1,914.55,2.4,Online,Kuala Lumpur,Yes,18,8/1/2024,S939,Yes
+O1139,Mobile,Hp,Home Appliance,617.52,2,1235.04,1.7,Online,Chennai,No,42,4/30/2021,S964,Yes
+O1140,Tablet,Dell,Home Appliance,241.12,5,1205.6,4.5,Card,Singapore,Yes,22,3/6/2024,S441,No
+O1141,Mobile,Samsung,Electronics,2772.57,1,2772.57,2.8,Cash,Kuala Lumpur,No,4,1/3/2025,S811,Yes
+O1142,Mobile,Panasonic,Home Appliance,2860.33,10,28603.3,1.1,Card,Singapore,No,36,12/31/2020,S228,Yes
+O1143,Laptop,Samsung,Home Appliance,2565.01,1,2565.01,4.2,Cash,Chennai,Yes,63,2/5/2022,S155,Yes
+O1144,Microwave Oven,Hp,Electronics,2700.49,10,27004.9,3.1,Online,Chennai,Yes,70,3/28/2021,S539,No
+O1145,Mobile,Dell,Electronics,818.63,7,5730.41,4.2,Cash,Mumbai,Yes,36,11/24/2023,S371,Yes
+O1146,Tablet,Dell,Electronics,1632.35,7,11426.45,1.2,Online,Chennai,No,55,3/25/2025,S615,Yes
+O1147,Tv,Sony,Home Appliance,1499.78,1,1499.78,3.6,Online,Chennai,No,3,10/9/2020,S461,Yes
+O1148,Laptop,Panasonic,Electronics,624.56,10,6245.6,2.91973466,Online,Chennai,Yes,33,11/7/2023,S328,No
+O1149,Laptop,Lg,Electronics,137.04,7,959.28,1.1,Card,Singapore,Yes,98,7/28/2022,S585,No
+O1150,Microwave Oven,Sony,Home Appliance,2641.35,1,2641.35,1.1,Online,Singapore,No,84,1/9/2024,S359,No
+O1151,Mobile,Sony,Home Appliance,449.81,9,4048.29,1.5,Online,Mumbai,No,19,11/30/2024,S882,Yes
+O1152,Mobile,Lg,Home Appliance,1702.83,6,10216.98,2.3,Online,Kuala Lumpur,Yes,90,1/11/2021,S767,Yes
+O1153,Laptop,Panasonic,Electronics,1861.76,3,5585.28,4,Card,Chennai,No,88,2/12/2021,S560,Yes
+O1154,Tv,Samsung,Home Appliance,434.81,5,2174.05,1.4,Card,Kuala Lumpur,No,74,8/28/2025,S338,Yes
+O1155,Tv,Panasonic,Home Appliance,2637.64,9,23738.76,2.1,Cash,Singapore,No,8,1/4/2023,S518,Yes
+O1156,Washing Machine,Panasonic,Electronics,807.74,3,2423.22,3.1,Cash,Jakarta,Yes,85,6/16/2025,S811,Yes
+O1157,Tablet,Panasonic,Home Appliance,1104.35,2,2208.7,1,Card,Singapore,Yes,6,1/23/2020,S758,Yes
+O1158,Mobile,Panasonic,Electronics,2397.38,4,9589.52,2.6,Online,Singapore,Yes,95,3/1/2022,S763,No
+O1159,Microwave Oven,Lg,Electronics,354.6,2,709.2,1.6,Cash,Singapore,Yes,64,7/28/2023,S358,No
+O1160,Mobile,Samsung,Home Appliance,2078.03,3,6234.09,2.3,Online,Kuala Lumpur,Yes,80,8/6/2024,S434,Yes
+O1161,Mobile,Samsung,Electronics,2482.59,4,9930.36,2.1,Online,Chennai,Yes,4,11/24/2025,S871,No
+O1162,Laptop,Lg,Home Appliance,2930.48,4,11721.92,3.8,Online,Singapore,Yes,18,10/2/2024,S274,No
+O1163,Laptop,Sony,Electronics,2764.14,10,27641.4,2.91973466,Card,Mumbai,Yes,18,2/15/2023,S731,No
+O1164,Laptop,Panasonic,Electronics,334.96,6,2009.76,2.91973466,Cash,Chennai,Yes,87,6/22/2023,S386,Yes
+O1165,Mobile,Dell,Home Appliance,2918.9,9,26270.1,3.1,Cash,Mumbai,No,69,6/25/2023,S490,No
+O1166,Microwave Oven,Apple,Home Appliance,192.22,10,1922.2,3.3,Online,Mumbai,No,8,8/26/2025,S582,Yes
+O1167,Tablet,Panasonic,Electronics,1311.73,6,7870.38,3.9,Card,Kuala Lumpur,No,88,10/20/2021,S981,Yes
+O1168,Microwave Oven,Panasonic,Home Appliance,1371.8,8,10974.4,4,Cash,Chennai,Yes,23,7/20/2024,S788,No
+O1169,Tv,Hp,Electronics,2484.73,10,24847.3,4.3,Cash,Chennai,Yes,74,6/30/2022,S777,No
+O1170,Tablet,Samsung,Home Appliance,773.65,1,773.65,2.3,Online,Mumbai,Yes,56,3/30/2025,S208,Yes
+O1171,Laptop,Hp,Electronics,2793.51,3,8380.53,2.7,Card,Chennai,No,35,7/13/2024,S716,Yes
+O1172,Laptop,Hp,Electronics,159.07,1,159.07,5,Cash,Mumbai,Yes,11,12/3/2023,S401,Yes
+O1173,Microwave Oven,Panasonic,Home Appliance,2992.35,7,20946.45,2.91973466,Cash,Kuala Lumpur,No,47,9/18/2024,S215,No
+O1174,Laptop,Panasonic,Electronics,393.86,9,3544.74,2.91973466,Card,Chennai,Yes,15,9/13/2023,S368,No
+O1175,Mobile,Apple,Home Appliance,968.02,10,9680.2,4.2,Cash,Singapore,No,0,4/23/2021,S673,Yes
+O1176,Washing Machine,Dell,Home Appliance,143.26,6,859.56,3.3,Card,Chennai,No,69,7/29/2020,S821,Yes
+O1177,Tablet,Samsung,Electronics,323.63,9,2912.67,3.2,Card,Jakarta,Yes,2,6/8/2024,S278,No
+O1178,Tablet,Sony,Home Appliance,2166.77,9,19500.93,2.1,Online,Jakarta,No,84,5/7/2025,S619,No
+O1179,Tablet,Samsung,Home Appliance,2397.15,3,7191.45,5,Online,Mumbai,Yes,65,10/5/2024,S233,No
+O1180,Tablet,Sony,Electronics,2348.04,9,21132.36,3.8,Card,Singapore,No,58,12/23/2023,S961,No
+O1181,Laptop,Panasonic,Home Appliance,1789.83,1,1789.83,2.91973466,Online,Chennai,Yes,63,8/13/2023,S335,Yes
+O1182,Laptop,Panasonic,Electronics,1752.5,3,5257.5,1.9,Online,Chennai,No,46,12/11/2025,S401,No
+O1183,Microwave Oven,Dell,Home Appliance,1846.01,9,16614.09,3.6,Cash,Chennai,Yes,47,4/10/2024,S683,No
+O1184,Microwave Oven,Apple,Electronics,1288.14,6,7728.84,2.91973466,Card,Singapore,No,2,5/29/2023,S345,No
+O1185,Tv,Panasonic,Electronics,2612.26,7,18285.82,2.6,Cash,Mumbai,No,88,12/8/2024,S101,Yes
+O1186,Tablet,Lg,Home Appliance,565.71,6,3394.26,2.3,Card,Chennai,Yes,26,12/29/2025,S940,No
+O1187,Tv,Lg,Electronics,1143.37,8,9146.96,1.4,Cash,Chennai,Yes,65,2/21/2021,S960,Yes
+O1188,Laptop,Lg,Electronics,2131.61,3,6394.83,3.5,Card,Kuala Lumpur,Yes,63,7/26/2024,S733,No
+O1189,Laptop,Dell,Electronics,615.49,8,4923.92,2.9,Cash,Kuala Lumpur,Yes,68,10/9/2023,S583,No
+O1190,Washing Machine,Sony,Electronics,450.06,4,1800.24,3.4,Cash,Singapore,No,78,3/1/2023,S456,Yes
+O1191,Mobile,Lg,Electronics,1241.19,1,1241.19,5,Card,Jakarta,No,17,5/4/2023,S665,No
+O1192,Tablet,Sony,Electronics,2500.79,7,17505.53,3.7,Card,Chennai,No,4,7/8/2025,S288,No
+O1193,Tv,Lg,Home Appliance,2442.93,4,9771.72,1.3,Cash,Jakarta,No,29,3/19/2023,S726,Yes
+O1194,Laptop,Dell,Electronics,388.12,4,1552.48,4.8,Online,Chennai,No,33,1/7/2023,S249,No
+O1195,Laptop,Apple,Home Appliance,2362.16,9,21259.44,2.1,Cash,Chennai,Yes,42,4/17/2024,S537,No
+O1196,Microwave Oven,Dell,Electronics,567.99,6,3407.94,2.4,Online,Mumbai,Yes,56,10/16/2022,S401,Yes
+O1197,Tablet,Hp,Home Appliance,2311.65,6,13869.9,3,Online,Mumbai,Yes,53,8/16/2022,S263,No
+O1198,Microwave Oven,Hp,Electronics,1649.84,9,14848.56,3.6,Card,Jakarta,Yes,97,7/21/2024,S864,No
+O1199,Laptop,Panasonic,Home Appliance,329.07,1,329.07,2.91973466,Cash,Chennai,Yes,26,8/16/2023,S142,No
+O1200,Mobile,Sony,Home Appliance,2534.59,5,12672.95,1.9,Card,Chennai,Yes,58,1/21/2025,S233,No
+O1201,Tablet,Sony,Electronics,2505.02,10,25050.2,2,Cash,Kuala Lumpur,Yes,96,8/8/2023,S831,Yes
+O1202,Washing Machine,Panasonic,Home Appliance,2735,7,19145,4.9,Cash,Chennai,Yes,50,1/4/2025,S714,Yes
+O1203,Microwave Oven,Lg,Electronics,1891.11,1,1891.11,1.7,Cash,Kuala Lumpur,Yes,38,3/4/2025,S265,Yes
+O1204,Mobile,Apple,Home Appliance,2142.16,7,14995.12,2.5,Cash,Kuala Lumpur,No,8,11/20/2025,S585,Yes
+O1205,Mobile,Dell,Home Appliance,2817.97,8,22543.76,4.2,Online,Mumbai,Yes,50,3/1/2025,S325,Yes
+O1206,Laptop,Panasonic,Electronics,858.27,1,858.27,1.9,Online,Singapore,No,63,8/8/2023,S865,No
+O1207,Laptop,Panasonic,Home Appliance,520.83,5,2604.15,4,Online,Chennai,No,33,12/16/2025,S717,Yes
+O1208,Mobile,Samsung,Electronics,1999.65,3,5998.95,2.6,Cash,Chennai,Yes,28,11/4/2021,S820,No
+O1209,Tablet,Lg,Electronics,115.6,1,115.6,4.1,Cash,Singapore,Yes,19,6/16/2021,S868,No
+O1210,Mobile,Hp,Home Appliance,1608.7,4,6434.8,2.2,Cash,Jakarta,Yes,75,3/4/2022,S587,No
+O1211,Laptop,Panasonic,Home Appliance,2435.91,5,12179.55,2.91973466,Cash,Chennai,Yes,56,3/19/2020,S741,Yes
+O1212,Tablet,Panasonic,Electronics,2312.44,3,6937.32,3.1,Online,Kuala Lumpur,Yes,94,5/14/2020,S411,No
+O1213,Tablet,Lg,Home Appliance,2776.36,8,22210.88,1.9,Card,Kuala Lumpur,Yes,30,7/26/2023,S328,Yes
+O1214,Tablet,Dell,Electronics,735.97,10,7359.7,4.3,Card,Chennai,No,94,6/27/2024,S965,No
+O1215,Mobile,Dell,Home Appliance,2025.56,8,16204.48,4.7,Card,Mumbai,Yes,81,8/7/2024,S292,Yes
+O1216,Tv,Panasonic,Home Appliance,276.57,6,1659.42,1.5,Cash,Singapore,No,67,6/29/2023,S765,Yes
+O1217,Laptop,Apple,Electronics,1089.21,8,8713.68,2.7,Card,Kuala Lumpur,No,52,12/27/2024,S426,Yes
+O1218,Tablet,Samsung,Home Appliance,310.46,7,2173.22,4.9,Online,Kuala Lumpur,Yes,73,4/7/2021,S333,Yes
+O1219,Laptop,Samsung,Electronics,1429.92,5,7149.6,4.4,Card,Chennai,No,18,5/28/2024,S658,No
+O1220,Laptop,Sony,Home Appliance,1628.72,9,14658.48,1.8,Card,Mumbai,Yes,86,1/9/2025,S337,No
+O1221,Laptop,Lg,Electronics,677.17,5,3385.85,4.7,Cash,Mumbai,Yes,48,1/6/2025,S546,No
+O1222,Washing Machine,Panasonic,Home Appliance,239.16,4,956.64,2.4,Online,Mumbai,Yes,63,9/16/2022,S110,No
+O1223,Tablet,Panasonic,Electronics,718.2,3,2154.6,2.7,Card,Chennai,No,3,10/25/2025,S742,Yes
+O1224,Mobile,Dell,Home Appliance,2687.12,8,21496.96,3.6,Online,Singapore,Yes,96,2/18/2022,S953,Yes
+O1225,Laptop,Sony,Home Appliance,2452.72,1,2452.72,1.9,Card,Singapore,Yes,95,2/10/2022,S176,Yes
+O1226,Tv,Apple,Electronics,2053.35,2,4106.7,3.6,Online,Mumbai,No,94,7/5/2023,S265,No
+O1227,Washing Machine,Apple,Home Appliance,394.09,7,2758.63,1.9,Online,Singapore,Yes,50,10/31/2022,S297,Yes
+O1228,Tv,Apple,Electronics,2754.09,3,8262.27,3.9,Online,Chennai,No,66,12/1/2021,S125,Yes
+O1229,Laptop,Apple,Home Appliance,1888.9,10,18889,2.5,Online,Chennai,No,33,10/5/2022,S916,No
+O1230,Microwave Oven,Hp,Electronics,1035.69,10,10356.9,4.1,Card,Kuala Lumpur,Yes,59,4/13/2020,S662,No
+O1231,Laptop,Panasonic,Electronics,111.72,3,335.16,2.91973466,Online,Chennai,Yes,72,2/19/2021,S536,No
+O1232,Washing Machine,Sony,Electronics,1238.59,2,2477.18,1.6,Card,Mumbai,No,35,5/16/2020,S941,Yes
+O1233,Washing Machine,Lg,Electronics,1148.4,5,5742,3.5,Online,Jakarta,No,70,9/15/2020,S622,Yes
+O1234,Laptop,Panasonic,Home Appliance,820.3,10,8203,2.91973466,Card,Chennai,Yes,7,9/2/2020,S578,No
+O1235,Laptop,Panasonic,Home Appliance,1641.92,10,16419.2,2.91973466,Online,Chennai,Yes,98,12/4/2022,S631,Yes
+O1236,Laptop,Samsung,Electronics,2835.94,1,2835.94,2.7,Online,Jakarta,Yes,66,1/16/2023,S252,No
+O1237,Mobile,Samsung,Electronics,1567.95,3,4703.85,2.91973466,Online,Mumbai,Yes,74,5/3/2024,S449,Yes
+O1238,Laptop,Sony,Home Appliance,1985.8,7,13900.6,3,Online,Jakarta,No,66,10/22/2021,S413,Yes
+O1239,Laptop,Panasonic,Home Appliance,1382.86,4,5531.44,2.91973466,Card,Chennai,Yes,77,10/9/2022,S250,No
+O1240,Washing Machine,Apple,Electronics,1948.91,9,17540.19,2,Card,Kuala Lumpur,Yes,20,4/29/2021,S148,No
+O1241,Microwave Oven,Samsung,Electronics,1018.14,7,7126.98,4.7,Card,Jakarta,Yes,55,6/6/2021,S559,No
+O1242,Tablet,Apple,Home Appliance,1828.82,5,9144.1,3.7,Card,Jakarta,Yes,68,1/16/2024,S105,Yes
+O1243,Tv,Hp,Home Appliance,2759.97,7,19319.79,1.8,Card,Singapore,No,48,6/29/2020,S711,Yes
+O1244,Washing Machine,Apple,Home Appliance,439.77,4,1759.08,2.91973466,Online,Chennai,Yes,12,12/8/2020,S634,No
+O1245,Tv,Apple,Home Appliance,651.96,5,3259.8,2.5,Online,Mumbai,Yes,34,4/20/2020,S112,Yes
+O1246,Tv,Sony,Home Appliance,2990.9,8,23927.2,2.91973466,Online,Singapore,Yes,60,4/19/2021,S571,No
+O1247,Microwave Oven,Panasonic,Electronics,2456.26,1,2456.26,2.2,Online,Jakarta,Yes,91,2/24/2020,S168,Yes
+O1248,Laptop,Panasonic,Electronics,879.03,1,879.03,2.91973466,Card,Chennai,Yes,71,4/29/2020,S688,No
+O1249,Mobile,Apple,Electronics,962.69,9,8664.21,1.2,Online,Singapore,Yes,84,8/1/2023,S351,No
+O1250,Microwave Oven,Hp,Home Appliance,2636.1,1,2636.1,3.7,Online,Mumbai,No,19,6/7/2024,S108,Yes
+O1251,Microwave Oven,Dell,Home Appliance,2681.34,10,26813.4,4.8,Online,Jakarta,No,75,5/6/2021,S507,No
+O1252,Laptop,Dell,Electronics,887.06,5,4435.3,2.5,Cash,Chennai,No,60,3/9/2021,S464,Yes
+O1253,Laptop,Lg,Home Appliance,1241.9,10,12419,2.6,Card,Chennai,No,85,4/7/2022,S365,No
+O1254,Tv,Apple,Home Appliance,2132.19,5,10660.95,3.8,Online,Chennai,No,15,10/27/2022,S429,Yes
+O1255,Tv,Sony,Home Appliance,1432.57,1,1432.57,3,Card,Chennai,Yes,66,3/22/2021,S435,No
+O1256,Laptop,Panasonic,Electronics,195.39,10,1953.9,2.91973466,Card,Chennai,Yes,9,2/1/2024,S382,Yes
+O1257,Laptop,Hp,Electronics,1593.67,6,9562.02,4.5,Online,Jakarta,Yes,69,10/24/2020,S836,Yes
+O1258,Microwave Oven,Sony,Electronics,875.1,3,2625.3,4.6,Cash,Mumbai,Yes,4,2/8/2020,S331,Yes
+O1259,Microwave Oven,Sony,Electronics,1114.78,8,8918.24,1.9,Cash,Chennai,No,61,10/9/2024,S607,Yes
+O1260,Washing Machine,Apple,Electronics,2164.32,10,21643.2,4.5,Online,Jakarta,No,96,11/20/2024,S952,Yes
+O1261,Tablet,Dell,Home Appliance,754.82,10,7548.2,2.7,Card,Jakarta,No,80,4/9/2020,S806,Yes
+O1262,Microwave Oven,Lg,Home Appliance,538.55,2,1077.1,2.6,Card,Jakarta,Yes,86,6/8/2022,S125,No
+O1263,Mobile,Apple,Home Appliance,1035.21,2,2070.42,4.1,Online,Singapore,Yes,97,2/22/2021,S806,Yes
+O1264,Mobile,Hp,Home Appliance,2841.66,3,8524.98,2.3,Card,Chennai,No,61,10/11/2025,S122,Yes
+O1265,Washing Machine,Panasonic,Home Appliance,134.94,9,1214.46,1.6,Cash,Mumbai,No,64,6/5/2020,S891,Yes
+O1266,Washing Machine,Panasonic,Home Appliance,1639.5,5,8197.5,3.5,Card,Singapore,Yes,35,6/22/2022,S538,No
+O1267,Microwave Oven,Apple,Electronics,1129.18,8,9033.44,4.9,Card,Singapore,No,49,6/20/2023,S478,No
+O1268,Tablet,Lg,Electronics,1188.4,2,2376.8,1.2,Cash,Jakarta,Yes,70,12/1/2022,S316,No
+O1269,Laptop,Dell,Home Appliance,2702.15,4,10808.6,2.3,Card,Mumbai,Yes,73,6/1/2022,S350,No
+O1270,Tv,Lg,Home Appliance,1768.22,6,10609.32,4.1,Card,Jakarta,No,97,2/6/2024,S951,No
+O1271,Tablet,Dell,Home Appliance,1472.27,1,1472.27,2.91973466,Cash,Jakarta,Yes,22,4/27/2022,S711,No
+O1272,Mobile,Lg,Home Appliance,463.2,2,926.4,3.2,Online,Chennai,No,32,9/23/2024,S117,No
+O1273,Laptop,Samsung,Home Appliance,2138.65,6,12831.9,2.8,Card,Singapore,Yes,18,2/23/2021,S149,No
+O1274,Laptop,Apple,Home Appliance,1851.66,6,11109.96,3.6,Cash,Chennai,No,94,8/20/2024,S664,Yes
+O1275,Mobile,Apple,Home Appliance,617.08,8,4936.64,2.91973466,Card,Singapore,Yes,59,5/24/2021,S166,No
+O1276,Laptop,Hp,Home Appliance,2963.54,10,29635.4,3.7,Online,Chennai,No,14,2/9/2023,S310,No
+O1277,Laptop,Apple,Electronics,1882.8,3,5648.4,4,Cash,Chennai,No,31,11/23/2025,S609,No
+O1278,Microwave Oven,Panasonic,Electronics,1614.22,7,11299.54,3.8,Cash,Chennai,Yes,34,1/2/2020,S966,Yes
+O1279,Washing Machine,Apple,Electronics,591.94,3,1775.82,4.4,Cash,Mumbai,Yes,76,9/7/2023,S144,No
+O1280,Mobile,Samsung,Electronics,2370.34,2,4740.68,2.7,Card,Jakarta,Yes,40,2/2/2022,S728,Yes
+O1281,Laptop,Hp,Electronics,1743.53,6,10461.18,1.9,Online,Singapore,Yes,18,12/26/2023,S864,Yes
+O1282,Tablet,Lg,Home Appliance,957.1,2,1914.2,3.9,Card,Singapore,Yes,90,1/4/2021,S752,No
+O1283,Tv,Samsung,Home Appliance,791.01,9,7119.09,2.3,Cash,Kuala Lumpur,Yes,2,4/1/2025,S656,No
+O1284,Tv,Panasonic,Electronics,711.11,10,7111.1,2.8,Card,Mumbai,No,74,6/7/2022,S147,No
+O1285,Mobile,Hp,Electronics,1291.42,6,7748.52,1.4,Online,Chennai,No,87,1/21/2025,S605,No
+O1286,Mobile,Sony,Home Appliance,2804.29,6,16825.74,5,Cash,Kuala Lumpur,Yes,42,5/20/2022,S109,No
+O1287,Microwave Oven,Samsung,Home Appliance,1499.76,1,1499.76,4.6,Card,Chennai,Yes,49,1/3/2025,S246,Yes
+O1288,Tablet,Apple,Home Appliance,2844.05,9,25596.45,1.7,Online,Kuala Lumpur,No,6,5/15/2025,S858,No
+O1289,Tv,Panasonic,Home Appliance,2903.56,3,8710.68,3.4,Card,Singapore,No,39,12/26/2025,S807,No
+O1290,Washing Machine,Panasonic,Electronics,1487.07,8,11896.56,3.5,Cash,Singapore,No,31,12/18/2020,S222,Yes
+O1291,Microwave Oven,Panasonic,Home Appliance,1606.47,1,1606.47,3.6,Cash,Jakarta,No,6,8/14/2020,S852,No
+O1292,Microwave Oven,Panasonic,Electronics,2491.03,3,7473.09,4.8,Online,Singapore,Yes,65,1/7/2022,S886,Yes
+O1293,Washing Machine,Sony,Electronics,1725.66,2,3451.32,2.5,Cash,Mumbai,Yes,89,7/4/2023,S966,No
+O1294,Laptop,Panasonic,Home Appliance,2838.65,8,22709.2,2.91973466,Card,Chennai,Yes,21,6/6/2021,S860,No
+O1295,Mobile,Samsung,Electronics,2084.02,9,18756.18,4.6,Online,Chennai,Yes,54,9/11/2024,S752,Yes
+O1296,Mobile,Dell,Electronics,2798.45,2,5596.9,4.7,Online,Mumbai,No,35,9/26/2025,S516,Yes
+O1297,Mobile,Samsung,Electronics,2656.78,1,2656.78,3.1,Card,Chennai,Yes,61,5/31/2023,S440,Yes
+O1298,Tablet,Panasonic,Electronics,1968.36,4,7873.44,3.7,Cash,Chennai,No,89,7/19/2023,S616,No
+O1299,Tv,Sony,Electronics,733.23,2,1466.46,1.4,Card,Kuala Lumpur,Yes,76,11/4/2022,S832,Yes
+O1300,Mobile,Panasonic,Home Appliance,364.71,8,2917.68,2.91973466,Online,Jakarta,No,43,9/26/2024,S916,Yes
+O1301,Microwave Oven,Lg,Home Appliance,1340.41,8,10723.28,2.1,Card,Singapore,Yes,79,3/23/2021,S518,No
+O1302,Mobile,Apple,Electronics,931.82,6,5590.92,2.7,Cash,Chennai,No,80,4/29/2020,S237,Yes
+O1303,Laptop,Panasonic,Home Appliance,2029.53,5,10147.65,4.2,Card,Chennai,Yes,77,6/30/2025,S385,Yes
+O1304,Microwave Oven,Sony,Electronics,356.83,1,356.83,4.9,Card,Kuala Lumpur,Yes,5,7/21/2022,S172,No
+O1305,Tv,Samsung,Home Appliance,1779.34,6,10676.04,1.2,Online,Chennai,No,91,10/3/2025,S593,No
+O1306,Laptop,Panasonic,Home Appliance,1491.97,5,7459.85,2.91973466,Cash,Chennai,Yes,73,6/9/2021,S426,No
+O1307,Tablet,Lg,Home Appliance,1120.59,5,5602.95,4.3,Cash,Jakarta,No,50,9/17/2023,S703,No
+O1308,Tablet,Hp,Electronics,1535.19,10,15351.9,3,Online,Mumbai,Yes,62,2/27/2021,S306,Yes
+O1309,Mobile,Dell,Home Appliance,2204.98,1,2204.98,2.91973466,Cash,Jakarta,No,65,2/5/2023,S186,No
+O1310,Mobile,Sony,Home Appliance,750.94,2,1501.88,2.1,Cash,Chennai,No,10,4/18/2024,S224,No
+O1311,Laptop,Sony,Electronics,976.38,8,7811.04,2.3,Card,Chennai,Yes,41,8/15/2025,S989,Yes
+O1312,Microwave Oven,Lg,Home Appliance,1830.12,10,18301.2,3.4,Online,Singapore,No,48,3/20/2021,S935,Yes
+O1313,Tablet,Samsung,Electronics,958.26,10,9582.6,4.8,Card,Singapore,Yes,16,9/25/2021,S788,No
+O1314,Tv,Sony,Home Appliance,1510.28,4,6041.12,3.5,Online,Jakarta,Yes,90,11/12/2020,S900,No
+O1315,Mobile,Panasonic,Home Appliance,431.45,4,1725.8,2.1,Cash,Kuala Lumpur,No,26,2/11/2022,S579,Yes
+O1316,Microwave Oven,Hp,Electronics,1794.67,8,14357.36,1.2,Cash,Jakarta,Yes,96,11/2/2023,S947,No
+O1317,Microwave Oven,Lg,Electronics,1708.97,10,17089.7,4,Cash,Singapore,Yes,1,10/29/2024,S600,No
+O1318,Tv,Samsung,Electronics,799.42,1,799.42,3.4,Card,Kuala Lumpur,Yes,79,10/29/2024,S383,No
+O1319,Mobile,Samsung,Electronics,2710.77,1,2710.77,2.4,Online,Mumbai,Yes,57,3/3/2020,S352,Yes
+O1320,Washing Machine,Samsung,Home Appliance,1301.71,2,2603.42,4.4,Online,Singapore,Yes,3,2/29/2020,S201,Yes
+O1321,Washing Machine,Panasonic,Electronics,1352.88,5,6764.4,3.4,Online,Kuala Lumpur,Yes,84,3/5/2025,S129,Yes
+O1322,Mobile,Hp,Home Appliance,246.5,2,493,1.2,Card,Mumbai,No,76,3/4/2025,S818,Yes
+O1323,Laptop,Panasonic,Electronics,1940.31,8,15522.48,1.2,Online,Singapore,No,96,8/24/2020,S107,No
+O1324,Laptop,Apple,Home Appliance,753.18,10,7531.8,4,Card,Chennai,No,85,1/6/2022,S886,Yes
+O1325,Washing Machine,Dell,Electronics,1037.03,7,7259.21,4.5,Online,Mumbai,Yes,57,3/8/2024,S384,No
+O1326,Laptop,Panasonic,Electronics,1284.3,7,8990.1,2.91973466,Online,Chennai,Yes,17,9/4/2024,S316,No
+O1327,Microwave Oven,Apple,Home Appliance,2982.41,2,5964.82,3.4,Cash,Mumbai,Yes,17,4/19/2024,S483,Yes
+O1328,Laptop,Panasonic,Home Appliance,1847.01,7,12929.07,2.91973466,Cash,Chennai,Yes,23,3/22/2021,S548,No
+O1329,Laptop,Panasonic,Electronics,530.29,3,1590.87,2.91973466,Online,Chennai,Yes,58,4/5/2021,S413,No
+O1330,Laptop,Sony,Home Appliance,1762.57,4,7050.28,2.4,Card,Singapore,Yes,49,6/18/2020,S373,Yes
+O1331,Laptop,Panasonic,Electronics,1218.26,5,6091.3,2.91973466,Online,Chennai,Yes,68,9/7/2020,S638,No
+O1332,Laptop,Panasonic,Home Appliance,2076.1,9,18684.9,2.91973466,Card,Chennai,Yes,97,6/25/2023,S427,No
+O1333,Laptop,Panasonic,Home Appliance,393.01,8,3144.08,1.7,Cash,Jakarta,Yes,60,2/19/2024,S442,No
+O1334,Laptop,Panasonic,Electronics,2375.1,1,2375.1,2.91973466,Cash,Chennai,Yes,39,3/8/2025,S692,No
+O1335,Washing Machine,Hp,Electronics,1331.65,9,11984.85,1.2,Online,Mumbai,Yes,11,1/25/2020,S763,Yes
+O1336,Tv,Samsung,Home Appliance,2857.83,9,25720.47,1.9,Online,Jakarta,No,38,12/6/2021,S176,Yes
+O1337,Tablet,Panasonic,Home Appliance,2480,6,14880,1.6,Card,Jakarta,No,2,7/8/2025,S233,Yes
+O1338,Mobile,Panasonic,Home Appliance,1588.67,6,9532.02,4.9,Online,Mumbai,No,49,7/1/2024,S210,No
+O1339,Mobile,Hp,Electronics,1884.77,2,3769.54,4.4,Online,Kuala Lumpur,No,54,9/12/2022,S916,No
+O1340,Microwave Oven,Hp,Home Appliance,299.48,3,898.44,2.6,Cash,Kuala Lumpur,Yes,27,9/28/2021,S802,No
+O1341,Washing Machine,Apple,Home Appliance,2700.53,9,24304.77,1.9,Cash,Chennai,Yes,73,10/5/2025,S630,Yes
+O1342,Laptop,Panasonic,Home Appliance,2084.48,9,18760.32,2.91973466,Card,Chennai,Yes,84,11/30/2020,S509,No
+O1343,Washing Machine,Sony,Home Appliance,2265.61,1,2265.61,4,Card,Chennai,No,24,3/17/2023,S552,Yes
+O1344,Laptop,Panasonic,Home Appliance,2827,3,8481,2.5,Cash,Jakarta,Yes,36,4/8/2023,S600,No
+O1345,Tablet,Sony,Home Appliance,1563.27,7,10942.89,1.2,Cash,Jakarta,No,28,5/10/2023,S538,Yes
+O1346,Microwave Oven,Samsung,Electronics,1642.27,10,16422.7,3,Online,Kuala Lumpur,No,88,12/23/2025,S476,No
+O1347,Washing Machine,Hp,Electronics,2444.27,6,14665.62,2.7,Cash,Jakarta,Yes,22,10/9/2024,S894,No
+O1348,Tablet,Hp,Home Appliance,1009.8,7,7068.6,1,Online,Chennai,No,50,11/3/2023,S157,Yes
+O1349,Laptop,Panasonic,Electronics,1648.74,1,1648.74,2.91973466,Card,Chennai,Yes,3,3/15/2024,S142,Yes
+O1350,Mobile,Lg,Electronics,572.84,6,3437.04,2.91973466,Online,Mumbai,Yes,11,6/21/2021,S611,Yes
+O1351,Microwave Oven,Lg,Home Appliance,1296.81,3,3890.43,1.1,Online,Kuala Lumpur,Yes,42,1/30/2020,S184,Yes
+O1352,Washing Machine,Apple,Electronics,207.92,1,207.92,1,Card,Chennai,Yes,64,2/22/2025,S165,Yes
+O1353,Laptop,Panasonic,Electronics,2943.88,8,23551.04,1.1,Cash,Jakarta,Yes,36,12/26/2024,S769,No
+O1354,Tablet,Samsung,Electronics,1927.94,5,9639.7,1.8,Card,Kuala Lumpur,Yes,64,9/23/2020,S906,No
+O1355,Tablet,Samsung,Electronics,1776.7,3,5330.1,4.1,Cash,Mumbai,Yes,78,8/1/2024,S915,Yes
+O1356,Laptop,Panasonic,Home Appliance,2990.85,4,11963.4,1,Online,Singapore,No,30,2/20/2023,S222,No
+O1357,Laptop,Panasonic,Home Appliance,2280.98,9,20528.82,2.91973466,Card,Chennai,Yes,51,7/23/2020,S328,No
+O1358,Washing Machine,Panasonic,Home Appliance,2265.51,6,13593.06,2.91973466,Card,Kuala Lumpur,No,82,4/6/2020,S953,No
+O1359,Laptop,Dell,Electronics,1267.5,5,6337.5,3.5,Online,Singapore,Yes,32,5/19/2025,S226,Yes
+O1360,Tv,Panasonic,Electronics,2487.31,3,7461.93,2.1,Cash,Chennai,Yes,49,6/11/2024,S703,No
+O1361,Microwave Oven,Panasonic,Home Appliance,1223.2,2,2446.4,1.7,Online,Jakarta,No,37,12/7/2024,S576,No
+O1362,Washing Machine,Panasonic,Home Appliance,1901.13,5,9505.65,3.1,Card,Chennai,Yes,71,1/9/2023,S416,No
+O1363,Mobile,Apple,Home Appliance,1215.24,1,1215.24,2.3,Card,Jakarta,Yes,7,8/15/2020,S279,Yes
+O1364,Tv,Panasonic,Electronics,1871.79,8,14974.32,2.2,Online,Chennai,Yes,94,7/7/2021,S633,Yes
+O1365,Washing Machine,Panasonic,Home Appliance,2626.4,4,10505.6,2.6,Online,Singapore,Yes,87,5/9/2025,S777,No
+O1366,Tablet,Sony,Home Appliance,2632.83,7,18429.81,2.1,Online,Chennai,Yes,51,1/23/2022,S468,No
+O1367,Tv,Apple,Electronics,867.48,6,5204.88,2.1,Cash,Jakarta,Yes,67,4/2/2021,S930,Yes
+O1368,Mobile,Panasonic,Electronics,1483.2,1,1483.2,1.6,Online,Chennai,No,41,6/15/2024,S324,No
+O1369,Laptop,Sony,Home Appliance,856.1,2,1712.2,2.3,Online,Chennai,Yes,46,7/20/2023,S303,No
+O1370,Laptop,Lg,Home Appliance,292.36,6,1754.16,2.5,Cash,Singapore,Yes,3,5/10/2023,S860,Yes
+O1371,Laptop,Sony,Electronics,390.54,9,3514.86,2.7,Online,Mumbai,Yes,10,10/30/2025,S102,Yes
+O1372,Mobile,Hp,Electronics,1275.62,5,6378.1,2.6,Card,Kuala Lumpur,No,66,9/28/2023,S565,No
+O1373,Washing Machine,Sony,Electronics,1689.46,9,15205.14,3.9,Card,Chennai,Yes,100,5/9/2022,S222,Yes
+O1374,Washing Machine,Dell,Electronics,592.7,5,2963.5,4.9,Card,Chennai,Yes,51,3/20/2024,S479,No
+O1375,Washing Machine,Samsung,Electronics,2434.11,6,14604.66,2.4,Card,Mumbai,Yes,84,7/24/2020,S705,No
+O1376,Microwave Oven,Hp,Home Appliance,1809.59,1,1809.59,2.4,Card,Kuala Lumpur,Yes,28,4/30/2022,S448,No
+O1377,Tv,Lg,Home Appliance,2636.91,4,10547.64,4.1,Card,Mumbai,No,77,2/27/2020,S987,Yes
+O1378,Tv,Sony,Electronics,1913.7,9,17223.3,2.4,Card,Chennai,Yes,55,2/24/2020,S939,No
+O1379,Washing Machine,Apple,Electronics,1821.65,10,18216.5,3.6,Cash,Chennai,No,80,9/15/2024,S720,No
+O1380,Laptop,Panasonic,Electronics,1339.03,10,13390.3,4.8,Online,Singapore,Yes,98,9/3/2023,S401,No
+O1381,Tablet,Hp,Home Appliance,2460.47,3,7381.41,3.6,Online,Singapore,No,60,11/3/2025,S537,No
+O1382,Tablet,Lg,Electronics,2562.49,7,17937.43,3.1,Card,Singapore,Yes,87,5/26/2020,S166,Yes
+O1383,Laptop,Samsung,Home Appliance,2348.27,10,23482.7,4.5,Online,Chennai,No,75,7/21/2025,S231,Yes
+O1384,Mobile,Dell,Electronics,933.91,1,933.91,1.6,Card,Singapore,No,43,1/29/2021,S373,Yes
+O1385,Tablet,Sony,Home Appliance,473.72,10,4737.2,4.5,Online,Mumbai,Yes,91,10/19/2025,S857,Yes
+O1386,Washing Machine,Panasonic,Electronics,1797.37,4,7189.48,3.7,Card,Chennai,Yes,71,11/18/2025,S683,No
+O1387,Tv,Lg,Electronics,900.95,10,9009.5,2.8,Cash,Kuala Lumpur,No,62,8/5/2025,S316,Yes
+O1388,Washing Machine,Dell,Home Appliance,785.61,2,1571.22,1,Online,Kuala Lumpur,No,37,10/31/2023,S482,Yes
+O1389,Laptop,Apple,Electronics,884.48,1,884.48,1,Card,Kuala Lumpur,No,22,4/14/2022,S391,Yes
+O1390,Washing Machine,Dell,Home Appliance,2646.21,3,7938.63,1,Cash,Chennai,Yes,66,3/21/2024,S679,Yes
+O1391,Tablet,Hp,Home Appliance,2981.55,4,11926.2,1,Online,Chennai,Yes,69,12/21/2020,S339,Yes
+O1392,Washing Machine,Samsung,Electronics,708.84,1,708.84,2.4,Cash,Chennai,No,18,4/8/2021,S228,Yes
+O1393,Washing Machine,Dell,Home Appliance,2341.92,7,16393.44,4,Card,Singapore,No,33,4/27/2025,S812,No
+O1394,Microwave Oven,Lg,Electronics,2279.5,4,9118,3.3,Cash,Kuala Lumpur,Yes,85,8/17/2024,S288,Yes
+O1395,Tablet,Samsung,Home Appliance,460.7,10,4607,1.5,Cash,Singapore,Yes,34,9/2/2025,S884,No
+O1396,Microwave Oven,Panasonic,Home Appliance,600.82,3,1802.46,1.9,Cash,Singapore,No,64,11/22/2020,S495,No
+O1397,Laptop,Samsung,Electronics,222.07,5,1110.35,2.1,Card,Jakarta,Yes,26,7/4/2021,S943,No
+O1398,Mobile,Samsung,Electronics,2198.03,7,15386.21,2.5,Online,Jakarta,Yes,52,5/17/2025,S141,No
+O1399,Tablet,Apple,Electronics,1109.79,1,1109.79,3.9,Cash,Kuala Lumpur,Yes,10,7/7/2020,S290,Yes
+O1400,Tablet,Hp,Electronics,1640.35,10,16403.5,4.8,Online,Chennai,No,82,8/15/2024,S751,No
+O1401,Tablet,Dell,Home Appliance,2101.3,3,6303.9,1.1,Card,Mumbai,No,23,12/20/2020,S549,Yes
+O1402,Microwave Oven,Panasonic,Home Appliance,2370.47,9,21334.23,3.6,Cash,Chennai,Yes,83,8/20/2020,S380,No
+O1403,Microwave Oven,Lg,Electronics,173.87,2,347.74,5,Cash,Jakarta,No,31,1/17/2025,S489,No
+O1404,Mobile,Hp,Electronics,2137.51,2,4275.02,1.9,Online,Chennai,No,28,1/3/2023,S431,No
+O1405,Laptop,Samsung,Electronics,2058.9,4,8235.6,3.9,Cash,Chennai,Yes,77,8/6/2024,S805,Yes
+O1406,Washing Machine,Lg,Electronics,1739.91,8,13919.28,1.2,Cash,Chennai,Yes,85,1/15/2024,S132,No
+O1407,Washing Machine,Dell,Home Appliance,1727.56,2,3455.12,2.1,Cash,Chennai,No,93,11/5/2022,S404,Yes
+O1408,Laptop,Panasonic,Electronics,2688.15,2,5376.3,2.91973466,Online,Chennai,Yes,17,6/20/2025,S348,Yes
+O1409,Washing Machine,Panasonic,Home Appliance,2750.16,2,5500.32,2.6,Cash,Chennai,Yes,55,6/6/2022,S639,No
+O1410,Tablet,Sony,Electronics,2630.36,2,5260.72,1.9,Card,Kuala Lumpur,Yes,51,11/19/2022,S122,Yes
+O1411,Microwave Oven,Dell,Electronics,972.81,7,6809.67,4.1,Cash,Jakarta,No,4,1/31/2024,S891,No
+O1412,Laptop,Hp,Electronics,274.99,7,1924.93,2.7,Card,Jakarta,Yes,9,8/28/2025,S549,No
+O1413,Tablet,Apple,Electronics,2568.52,8,20548.16,1.8,Online,Chennai,Yes,77,5/19/2023,S338,Yes
+O1414,Laptop,Panasonic,Home Appliance,1554.89,3,4664.67,2.91973466,Online,Singapore,No,75,12/20/2025,S490,Yes
+O1415,Tv,Samsung,Electronics,1618.61,3,4855.83,2.4,Card,Jakarta,Yes,25,11/26/2021,S419,No
+O1416,Tv,Panasonic,Home Appliance,2303.19,9,20728.71,1.7,Cash,Chennai,No,39,6/8/2022,S804,No
+O1417,Laptop,Dell,Electronics,1672.47,5,8362.35,2.4,Cash,Jakarta,Yes,33,8/2/2020,S778,No
+O1418,Tv,Lg,Home Appliance,1509.41,9,13584.69,4.7,Online,Singapore,Yes,70,9/22/2021,S281,Yes
+O1419,Microwave Oven,Sony,Home Appliance,2971.64,8,23773.12,1.8,Online,Chennai,Yes,56,6/7/2021,S796,No
+O1420,Tv,Dell,Home Appliance,1244.6,3,3733.8,3.8,Online,Chennai,No,87,8/5/2023,S430,Yes
+O1421,Microwave Oven,Samsung,Electronics,2201.5,7,15410.5,1.9,Cash,Jakarta,No,81,9/6/2024,S604,No
+O1422,Laptop,Panasonic,Home Appliance,1408.41,3,4225.23,2.91973466,Card,Chennai,Yes,27,1/3/2020,S456,No
+O1423,Tablet,Dell,Home Appliance,523.46,10,5234.6,3.6,Cash,Chennai,No,59,12/26/2025,S794,Yes
+O1424,Microwave Oven,Dell,Home Appliance,2403,7,16821,3.6,Cash,Chennai,No,89,5/10/2022,S304,No
+O1425,Tv,Apple,Electronics,2738.39,9,24645.51,2,Card,Singapore,No,22,7/13/2022,S850,Yes
+O1426,Microwave Oven,Lg,Electronics,2843.76,5,14218.8,4.3,Card,Chennai,No,44,10/25/2021,S946,No
+O1427,Tablet,Panasonic,Electronics,1330.6,10,13306,4,Online,Chennai,No,74,5/27/2023,S716,Yes
+O1428,Laptop,Panasonic,Home Appliance,2514.18,7,17599.26,2.91973466,Card,Chennai,Yes,46,6/12/2024,S271,No
+O1429,Laptop,Panasonic,Electronics,880.21,7,6161.47,2.91973466,Card,Chennai,Yes,20,7/25/2022,S824,Yes
+O1430,Washing Machine,Hp,Electronics,1774.43,10,17744.3,2.9,Card,Singapore,No,8,6/20/2025,S284,Yes
+O1431,Laptop,Panasonic,Home Appliance,1735.31,6,10411.86,2.91973466,Card,Chennai,Yes,47,3/1/2020,S920,No
+O1432,Microwave Oven,Lg,Electronics,2293.67,3,6881.01,4.1,Cash,Jakarta,Yes,46,4/16/2024,S584,Yes
+O1433,Washing Machine,Hp,Electronics,425.95,2,851.9,1.5,Online,Mumbai,No,78,2/1/2024,S329,No
+O1434,Laptop,Panasonic,Home Appliance,499.7,7,3497.9,2.91973466,Card,Chennai,Yes,35,2/8/2025,S508,No
+O1435,Washing Machine,Apple,Home Appliance,1859.04,7,13013.28,1.4,Card,Singapore,Yes,57,11/1/2020,S478,Yes
+O1436,Tablet,Panasonic,Home Appliance,2772.4,4,11089.6,2.9,Card,Chennai,Yes,87,3/3/2025,S248,Yes
+O1437,Laptop,Panasonic,Home Appliance,1523.11,7,10661.77,2.91973466,Card,Chennai,Yes,41,11/17/2021,S875,Yes
+O1438,Washing Machine,Dell,Electronics,901.77,8,7214.16,3.9,Online,Singapore,No,12,7/19/2024,S455,No
+O1439,Microwave Oven,Apple,Electronics,1063.2,9,9568.8,4.6,Online,Mumbai,No,93,12/8/2022,S864,No
+O1440,Tv,Dell,Electronics,182.99,5,914.95,1.7,Cash,Jakarta,No,40,2/9/2021,S687,Yes
+O1441,Washing Machine,Hp,Home Appliance,2403.25,9,21629.25,2.6,Cash,Singapore,No,72,1/15/2025,S102,Yes
+O1442,Tv,Sony,Electronics,1748.97,4,6995.88,1.1,Cash,Chennai,Yes,80,7/14/2020,S942,No
+O1443,Mobile,Apple,Electronics,266.5,6,1599,2.6,Cash,Jakarta,Yes,43,1/31/2022,S286,Yes
+O1444,Microwave Oven,Panasonic,Electronics,851.69,5,4258.45,1.5,Cash,Jakarta,Yes,83,2/16/2021,S823,No
+O1445,Tv,Sony,Electronics,1243.68,5,6218.4,2.5,Cash,Mumbai,No,16,12/27/2020,S750,No
+O1446,Laptop,Panasonic,Electronics,872.5,10,8725,2.91973466,Cash,Chennai,Yes,46,7/2/2023,S229,Yes
+O1447,Mobile,Dell,Home Appliance,137.08,4,548.32,2.91973466,Card,Chennai,Yes,15,6/13/2020,S905,No
+O1448,Washing Machine,Samsung,Home Appliance,1981.35,1,1981.35,1.4,Online,Singapore,Yes,90,4/3/2025,S776,Yes
+O1449,Laptop,Sony,Electronics,2880.87,6,17285.22,1.4,Cash,Mumbai,No,38,7/31/2023,S290,No
+O1450,Microwave Oven,Samsung,Home Appliance,2254.39,10,22543.9,1.9,Cash,Kuala Lumpur,Yes,30,6/15/2020,S679,No
+O1451,Tv,Panasonic,Electronics,419.4,5,2097,2.7,Card,Chennai,Yes,76,2/25/2020,S776,No
+O1452,Tv,Lg,Home Appliance,473.07,1,473.07,2.91973466,Online,Jakarta,No,0,2/19/2021,S421,No
+O1453,Microwave Oven,Apple,Home Appliance,2502.8,1,2502.8,3.6,Cash,Chennai,Yes,95,10/17/2024,S848,No
+O1454,Microwave Oven,Apple,Electronics,924.84,7,6473.88,2.91973466,Card,Jakarta,Yes,91,4/18/2020,S918,No
+O1455,Tv,Panasonic,Electronics,1900.85,9,17107.65,4.9,Card,Singapore,No,100,9/3/2025,S302,No
+O1456,Tv,Apple,Electronics,2295.45,5,11477.25,2,Card,Jakarta,No,6,3/15/2022,S106,No
+O1457,Washing Machine,Panasonic,Home Appliance,832.42,1,832.42,1.2,Cash,Chennai,No,51,11/10/2024,S953,Yes
+O1458,Laptop,Dell,Home Appliance,686.19,3,2058.57,4.4,Online,Kuala Lumpur,No,75,10/1/2022,S735,No
+O1459,Washing Machine,Hp,Home Appliance,1694.89,4,6779.56,3.2,Cash,Kuala Lumpur,Yes,11,7/3/2023,S355,Yes
+O1460,Laptop,Sony,Electronics,1852.85,5,9264.25,2.1,Cash,Jakarta,No,0,7/19/2021,S644,Yes
+O1461,Tv,Sony,Home Appliance,1172.99,4,4691.96,4.3,Cash,Chennai,Yes,94,2/17/2025,S841,Yes
+O1462,Laptop,Sony,Electronics,2810.88,8,22487.04,1.1,Online,Kuala Lumpur,Yes,63,4/3/2020,S784,No
+O1463,Microwave Oven,Lg,Home Appliance,918.74,3,2756.22,2.3,Card,Chennai,Yes,6,1/9/2021,S283,Yes
+O1464,Washing Machine,Sony,Home Appliance,2839.3,7,19875.1,2,Cash,Jakarta,Yes,98,9/10/2025,S958,Yes
+O1465,Washing Machine,Samsung,Electronics,2838.63,9,25547.67,4.8,Card,Singapore,Yes,68,8/17/2023,S143,No
+O1466,Washing Machine,Dell,Electronics,2586.22,7,18103.54,3.7,Card,Mumbai,Yes,18,3/15/2021,S990,No
+O1467,Tv,Hp,Electronics,1110.67,5,5553.35,4.2,Online,Mumbai,Yes,21,12/19/2022,S504,Yes
+O1468,Microwave Oven,Sony,Home Appliance,2147.1,6,12882.6,4.7,Card,Chennai,No,7,7/10/2020,S659,No
+O1469,Laptop,Apple,Electronics,1855.94,3,5567.82,2.5,Card,Mumbai,No,92,8/5/2021,S285,No
+O1470,Microwave Oven,Hp,Electronics,807.82,7,5654.74,3.6,Online,Kuala Lumpur,Yes,40,7/8/2020,S369,Yes
+O1471,Mobile,Sony,Electronics,2853.48,6,17120.88,2.9,Card,Jakarta,Yes,40,4/8/2020,S466,Yes
+O1472,Mobile,Hp,Home Appliance,2375.49,9,21379.41,3.9,Cash,Singapore,No,3,8/26/2021,S453,No
+O1473,Microwave Oven,Panasonic,Home Appliance,1620.58,3,4861.74,2.6,Online,Chennai,Yes,17,7/12/2022,S772,Yes
+O1474,Microwave Oven,Samsung,Electronics,2897.91,7,20285.37,2.1,Card,Kuala Lumpur,No,69,12/20/2023,S424,Yes
+O1475,Tv,Lg,Electronics,796.45,7,5575.15,3.7,Card,Mumbai,No,20,2/26/2020,S360,No
+O1476,Washing Machine,Panasonic,Electronics,227.09,4,908.36,3.4,Online,Mumbai,No,47,6/29/2021,S862,No
+O1477,Washing Machine,Dell,Electronics,1631.24,6,9787.44,2,Cash,Chennai,Yes,87,12/16/2023,S616,No
+O1478,Laptop,Panasonic,Home Appliance,544.77,8,4358.16,2,Cash,Jakarta,Yes,19,8/5/2020,S965,No
+O1479,Mobile,Hp,Home Appliance,1024.7,5,5123.5,1.5,Card,Singapore,Yes,79,2/16/2020,S539,Yes
+O1480,Laptop,Panasonic,Electronics,2155.36,2,4310.72,2.91973466,Cash,Chennai,Yes,10,11/8/2025,S550,No
+O1481,Washing Machine,Panasonic,Home Appliance,1470.38,10,14703.8,1.5,Cash,Jakarta,Yes,20,5/16/2024,S392,No
+O1482,Laptop,Panasonic,Electronics,1224.87,7,8574.09,3.3,Cash,Mumbai,Yes,98,1/27/2022,S556,No
+O1483,Tablet,Hp,Home Appliance,1012.65,8,8101.2,2.8,Card,Chennai,Yes,71,1/5/2024,S300,Yes
+O1484,Washing Machine,Hp,Home Appliance,1785.11,7,12495.77,4.4,Cash,Kuala Lumpur,No,52,6/10/2020,S910,Yes
+O1485,Laptop,Lg,Home Appliance,637.19,5,3185.95,1.4,Cash,Kuala Lumpur,No,39,12/5/2025,S251,No
+O1486,Washing Machine,Apple,Electronics,334.98,6,2009.88,3,Cash,Kuala Lumpur,Yes,43,11/29/2024,S455,Yes
+O1487,Tablet,Apple,Home Appliance,2185.66,5,10928.3,1,Card,Mumbai,Yes,42,1/5/2022,S422,No
+O1488,Tablet,Apple,Electronics,1968.62,10,19686.2,4,Cash,Kuala Lumpur,No,63,12/31/2025,S918,No
+O1489,Tablet,Samsung,Electronics,2385.65,2,4771.3,2.6,Online,Jakarta,No,70,9/19/2024,S994,No
+O1490,Laptop,Apple,Home Appliance,1474.37,7,10320.59,3,Cash,Kuala Lumpur,Yes,50,2/4/2024,S906,No
+O1491,Mobile,Samsung,Electronics,1863.15,4,7452.6,4.4,Card,Kuala Lumpur,Yes,59,10/19/2025,S740,No
+O1492,Mobile,Lg,Electronics,1663.06,9,14967.54,3,Cash,Kuala Lumpur,No,47,7/1/2020,S423,Yes
+O1493,Tablet,Panasonic,Home Appliance,2028.55,6,12171.3,4.4,Online,Kuala Lumpur,Yes,0,7/5/2021,S665,No
+O1494,Tablet,Panasonic,Electronics,1558.44,1,1558.44,4.8,Card,Mumbai,Yes,30,6/28/2022,S263,No
+O1495,Mobile,Hp,Home Appliance,2341.08,1,2341.08,4.4,Online,Jakarta,Yes,33,4/5/2024,S362,Yes
+O1496,Tv,Apple,Home Appliance,2810.51,9,25294.59,4.6,Online,Kuala Lumpur,Yes,24,10/24/2020,S550,No
+O1497,Tv,Hp,Electronics,196.22,6,1177.32,1.5,Cash,Mumbai,No,19,4/26/2022,S987,Yes
+O1498,Microwave Oven,Sony,Home Appliance,2988.63,2,5977.26,4.2,Cash,Mumbai,No,73,2/11/2021,S420,No
+O1499,Tv,Panasonic,Home Appliance,2467.53,6,14805.18,1.5,Online,Mumbai,No,80,2/5/2024,S436,Yes
+O1500,Laptop,Panasonic,Home Appliance,2756.54,7,19295.78,2.91973466,Card,Chennai,Yes,78,11/15/2022,S635,Yes
+O1501,Laptop,Panasonic,Electronics,1889.56,6,11337.36,2.91973466,Card,Chennai,Yes,87,5/11/2025,S559,Yes
+O1502,Tv,Samsung,Electronics,344.96,1,344.96,4,Cash,Chennai,No,90,2/1/2020,S812,No
+O1503,Laptop,Hp,Home Appliance,247.57,2,495.14,1.5,Card,Chennai,No,9,8/28/2020,S312,No
+O1504,Tablet,Panasonic,Electronics,979.12,10,9791.2,2.5,Card,Jakarta,No,32,2/13/2021,S374,No
+O1505,Tv,Hp,Home Appliance,559.47,9,5035.23,3.9,Card,Mumbai,No,91,6/12/2023,S999,Yes
+O1506,Tv,Panasonic,Home Appliance,605.87,6,3635.22,3.2,Card,Singapore,Yes,48,1/4/2025,S689,Yes
+O1507,Washing Machine,Panasonic,Home Appliance,2306.24,10,23062.4,3.8,Card,Chennai,No,100,5/4/2023,S476,No
+O1508,Tablet,Apple,Electronics,1377.85,7,9644.95,1.1,Online,Jakarta,No,53,6/25/2021,S874,Yes
+O1509,Tv,Apple,Home Appliance,2537.35,9,22836.15,2.8,Online,Chennai,No,47,6/6/2020,S232,Yes
+O1510,Mobile,Hp,Electronics,593.37,1,593.37,4.9,Card,Jakarta,No,21,1/19/2021,S826,Yes
+O1511,Laptop,Dell,Electronics,1721.36,10,17213.6,2.6,Card,Jakarta,No,21,1/16/2023,S340,Yes
+O1512,Washing Machine,Samsung,Electronics,569.45,6,3416.7,1.9,Card,Chennai,Yes,69,9/23/2021,S157,Yes
+O1513,Microwave Oven,Lg,Electronics,838.42,7,5868.94,1.7,Cash,Kuala Lumpur,Yes,38,5/15/2021,S979,Yes
+O1514,Laptop,Panasonic,Home Appliance,2989.35,8,23914.8,2.91973466,Online,Chennai,Yes,78,12/28/2021,S807,Yes
+O1515,Tv,Dell,Home Appliance,2030,10,20300,4.7,Card,Kuala Lumpur,Yes,68,8/26/2020,S589,No
+O1516,Tablet,Panasonic,Electronics,2759.41,7,19315.87,3.8,Card,Jakarta,No,59,8/13/2024,S844,Yes
+O1517,Tablet,Sony,Home Appliance,2600.29,2,5200.58,2,Card,Chennai,Yes,64,12/15/2021,S847,Yes
+O1518,Washing Machine,Hp,Electronics,2178.04,4,8712.16,2.91973466,Card,Kuala Lumpur,Yes,7,8/7/2022,S591,No
+O1519,Tv,Panasonic,Home Appliance,390.95,4,1563.8,2.4,Online,Chennai,Yes,24,1/22/2024,S360,Yes
+O1520,Laptop,Lg,Electronics,394.99,5,1974.95,4,Cash,Kuala Lumpur,No,73,2/14/2024,S683,No
+O1521,Laptop,Apple,Home Appliance,523.19,6,3139.14,4.8,Online,Kuala Lumpur,No,90,6/23/2024,S763,No
+O1522,Laptop,Hp,Home Appliance,1157.48,10,11574.8,3,Cash,Singapore,No,33,4/12/2023,S846,Yes
+O1523,Washing Machine,Samsung,Electronics,817.58,3,2452.74,4.1,Online,Kuala Lumpur,No,6,6/26/2023,S798,No
+O1524,Tv,Panasonic,Home Appliance,2158.55,8,17268.4,4.2,Cash,Mumbai,Yes,94,11/12/2024,S206,Yes
+O1525,Washing Machine,Sony,Home Appliance,1075.9,5,5379.5,3.8,Online,Mumbai,Yes,98,1/11/2025,S199,No
+O1526,Laptop,Panasonic,Electronics,1645.6,2,3291.2,2.91973466,Cash,Chennai,Yes,84,12/15/2022,S339,Yes
+O1527,Tablet,Panasonic,Electronics,1181.16,9,10630.44,3.8,Online,Jakarta,No,19,3/16/2021,S134,Yes
+O1528,Tv,Dell,Home Appliance,267.28,4,1069.12,1.7,Online,Jakarta,No,32,1/23/2025,S852,No
+O1529,Laptop,Panasonic,Home Appliance,1004.74,2,2009.48,2.91973466,Cash,Chennai,Yes,78,3/5/2025,S999,No
+O1530,Mobile,Lg,Electronics,1188.97,9,10700.73,1.1,Cash,Chennai,Yes,6,9/11/2025,S452,No
+O1531,Laptop,Hp,Home Appliance,1506.27,9,13556.43,1.2,Online,Mumbai,Yes,43,11/9/2020,S980,No
+O1532,Microwave Oven,Dell,Electronics,213.48,7,1494.36,1.3,Online,Kuala Lumpur,Yes,75,11/22/2021,S555,No
+O1533,Washing Machine,Panasonic,Electronics,1468.94,4,5875.76,2.3,Online,Jakarta,Yes,25,6/27/2023,S433,Yes
+O1534,Laptop,Panasonic,Electronics,2535.13,6,15210.78,2.91973466,Cash,Chennai,Yes,86,12/12/2023,S615,Yes
+O1535,Microwave Oven,Apple,Electronics,302.72,9,2724.48,4.7,Card,Kuala Lumpur,No,51,10/19/2021,S684,No
+O1536,Laptop,Hp,Electronics,2778.52,2,5557.04,2.3,Online,Chennai,No,40,4/11/2022,S526,No
+O1537,Tv,Apple,Home Appliance,722.05,6,4332.3,2.3,Card,Jakarta,Yes,72,1/16/2023,S646,No
+O1538,Microwave Oven,Panasonic,Electronics,1477.41,3,4432.23,2.6,Online,Kuala Lumpur,Yes,9,12/15/2025,S938,No
+O1539,Laptop,Lg,Electronics,961.48,5,4807.4,1.5,Card,Jakarta,Yes,66,5/19/2025,S987,No
+O1540,Microwave Oven,Dell,Home Appliance,1189.9,1,1189.9,4.7,Cash,Kuala Lumpur,Yes,53,4/14/2020,S939,Yes
+O1541,Laptop,Hp,Electronics,2833.32,4,11333.28,1,Online,Kuala Lumpur,No,9,4/17/2024,S626,No
+O1542,Tablet,Samsung,Home Appliance,1483.64,10,14836.4,2.8,Card,Chennai,Yes,55,12/4/2025,S254,Yes
+O1543,Microwave Oven,Samsung,Home Appliance,2089,9,18801,2.91973466,Card,Kuala Lumpur,No,12,1/1/2025,S839,No
+O1544,Laptop,Apple,Electronics,1545.25,2,3090.5,2.5,Card,Chennai,No,7,9/13/2024,S786,Yes
+O1545,Tv,Panasonic,Home Appliance,1739.16,6,10434.96,4.5,Online,Kuala Lumpur,Yes,2,11/22/2025,S919,Yes
+O1546,Laptop,Sony,Home Appliance,276.52,3,829.56,2.4,Card,Chennai,Yes,9,5/3/2020,S470,Yes
+O1547,Mobile,Lg,Electronics,1669.57,10,16695.7,4.9,Card,Chennai,No,50,12/10/2025,S638,Yes
+O1548,Mobile,Apple,Electronics,2140.87,5,10704.35,3.1,Online,Mumbai,No,68,3/20/2024,S988,No
+O1549,Tv,Sony,Home Appliance,144.15,2,288.3,3.4,Online,Jakarta,No,9,1/30/2025,S299,Yes
+O1550,Microwave Oven,Dell,Electronics,300.02,5,1500.1,3.7,Online,Jakarta,No,53,6/1/2024,S196,Yes
+O1551,Microwave Oven,Samsung,Home Appliance,1401.57,7,9810.99,1.8,Card,Singapore,No,71,6/12/2024,S215,No
+O1552,Laptop,Panasonic,Electronics,1403.49,2,2806.98,2.91973466,Cash,Chennai,Yes,42,9/23/2023,S305,Yes
+O1553,Tablet,Panasonic,Electronics,1979.02,7,13853.14,1.3,Cash,Chennai,No,90,6/9/2021,S712,No
+O1554,Tablet,Panasonic,Home Appliance,1503.09,5,7515.45,2.91973466,Card,Kuala Lumpur,No,95,5/14/2022,S213,Yes
+O1555,Laptop,Hp,Electronics,1884.23,4,7536.92,2.3,Card,Singapore,No,84,12/7/2024,S875,Yes
+O1556,Washing Machine,Dell,Home Appliance,2800.59,4,11202.36,3.9,Online,Jakarta,Yes,17,1/17/2022,S584,Yes
+O1557,Tablet,Panasonic,Home Appliance,682.09,2,1364.18,3.5,Cash,Mumbai,Yes,51,8/18/2023,S355,Yes
+O1558,Washing Machine,Panasonic,Home Appliance,908.37,10,9083.7,3.2,Card,Singapore,No,51,7/2/2025,S909,No
+O1559,Mobile,Hp,Home Appliance,181.13,3,543.39,3.9,Card,Mumbai,No,13,6/15/2020,S201,Yes
+O1560,Laptop,Sony,Electronics,972.46,10,9724.6,2.7,Card,Jakarta,Yes,57,3/7/2023,S682,No
+O1561,Tv,Dell,Home Appliance,1352.24,7,9465.68,2.2,Cash,Singapore,Yes,92,10/8/2023,S644,No
+O1562,Tablet,Panasonic,Home Appliance,2099.28,9,18893.52,3.8,Cash,Singapore,No,95,5/29/2025,S592,Yes
+O1563,Microwave Oven,Apple,Electronics,790.18,1,790.18,2,Online,Kuala Lumpur,Yes,73,2/17/2025,S442,No
+O1564,Tablet,Sony,Home Appliance,641.24,9,5771.16,3.2,Online,Singapore,Yes,57,3/12/2024,S450,Yes
+O1565,Washing Machine,Dell,Electronics,1575.59,2,3151.18,2.6,Card,Chennai,Yes,100,11/15/2024,S600,No
+O1566,Tv,Sony,Home Appliance,2306.65,3,6919.95,3.7,Online,Singapore,No,60,2/14/2025,S441,No
+O1567,Laptop,Hp,Home Appliance,2103.53,6,12621.18,3.5,Online,Mumbai,Yes,3,2/20/2024,S580,Yes
+O1568,Laptop,Dell,Home Appliance,2733.49,3,8200.47,3.7,Cash,Chennai,Yes,28,4/8/2025,S721,No
+O1569,Tv,Samsung,Electronics,1742.35,1,1742.35,4,Card,Kuala Lumpur,No,46,1/23/2023,S247,Yes
+O1570,Mobile,Panasonic,Electronics,237.16,6,1422.96,2,Cash,Mumbai,Yes,93,7/4/2020,S136,No
+O1571,Tv,Hp,Home Appliance,573.61,3,1720.83,3.7,Online,Chennai,No,13,7/20/2021,S401,No
+O1572,Laptop,Dell,Electronics,1820.82,6,10924.92,1.7,Cash,Chennai,No,79,1/4/2023,S308,Yes
+O1573,Washing Machine,Lg,Home Appliance,282.27,5,1411.35,1.9,Online,Kuala Lumpur,No,59,1/6/2021,S950,No
+O1574,Mobile,Samsung,Electronics,362.86,9,3265.74,3.1,Cash,Kuala Lumpur,Yes,61,7/26/2022,S954,No
+O1575,Tablet,Panasonic,Electronics,2968.17,8,23745.36,4.6,Online,Kuala Lumpur,No,38,10/10/2021,S144,No
+O1576,Washing Machine,Hp,Electronics,2482.78,5,12413.9,3.5,Cash,Kuala Lumpur,Yes,90,2/5/2025,S848,No
+O1577,Washing Machine,Samsung,Electronics,182.85,5,914.25,1.6,Cash,Chennai,Yes,71,6/15/2022,S629,Yes
+O1578,Laptop,Dell,Home Appliance,2648.02,4,10592.08,1.5,Card,Chennai,No,48,2/21/2022,S995,Yes
+O1579,Microwave Oven,Panasonic,Home Appliance,1007.51,5,5037.55,2.91973466,Online,Chennai,Yes,3,6/12/2020,S302,No
+O1580,Tablet,Sony,Electronics,796.98,8,6375.84,2.91973466,Cash,Singapore,No,11,10/22/2020,S251,No
+O1581,Mobile,Dell,Electronics,591.47,3,1774.41,4,Cash,Mumbai,Yes,78,3/7/2022,S441,Yes
+O1582,Washing Machine,Sony,Home Appliance,909.39,1,909.39,4.3,Online,Kuala Lumpur,Yes,50,7/17/2022,S902,Yes
+O1583,Tablet,Hp,Home Appliance,2004.7,1,2004.7,3.9,Online,Singapore,Yes,17,12/1/2023,S225,Yes
+O1584,Mobile,Samsung,Home Appliance,447.34,4,1789.36,1.2,Cash,Jakarta,No,78,5/18/2021,S598,No
+O1585,Tv,Dell,Electronics,1355.06,3,4065.18,2.5,Cash,Mumbai,Yes,35,2/28/2025,S477,No
+O1586,Tv,Dell,Electronics,1781.86,6,10691.16,2,Card,Kuala Lumpur,No,26,8/3/2024,S535,Yes
+O1587,Laptop,Panasonic,Home Appliance,190.52,9,1714.68,2.91973466,Card,Chennai,Yes,18,10/19/2020,S755,Yes
+O1588,Laptop,Panasonic,Home Appliance,1299.09,9,11691.81,2.91973466,Cash,Chennai,Yes,67,11/25/2022,S953,No
+O1589,Tv,Hp,Electronics,2851.13,7,19957.91,2.2,Card,Chennai,No,68,10/17/2024,S461,Yes
+O1590,Washing Machine,Samsung,Electronics,331.53,8,2652.24,2.91973466,Card,Kuala Lumpur,Yes,97,11/23/2022,S151,Yes
+O1591,Laptop,Panasonic,Home Appliance,1089.84,8,8718.72,2.91973466,Cash,Chennai,Yes,62,2/27/2023,S497,No
+O1592,Laptop,Samsung,Home Appliance,790.33,10,7903.3,4,Card,Singapore,No,99,1/22/2023,S299,Yes
+O1593,Mobile,Samsung,Electronics,2353.54,10,23535.4,4.3,Online,Kuala Lumpur,No,81,4/3/2025,S744,No
+O1594,Mobile,Hp,Home Appliance,2153.43,2,4306.86,4.8,Cash,Chennai,No,35,10/17/2024,S668,Yes
+O1595,Laptop,Samsung,Home Appliance,2228.31,1,2228.31,4.1,Online,Mumbai,No,51,6/16/2025,S597,No
+O1596,Tv,Hp,Electronics,274.7,4,1098.8,2.9,Card,Chennai,No,5,1/23/2020,S374,Yes
+O1597,Washing Machine,Panasonic,Electronics,2533.78,3,7601.34,3.6,Online,Kuala Lumpur,Yes,75,9/17/2023,S436,Yes
+O1598,Tv,Apple,Electronics,2281.01,7,15967.07,2.3,Card,Jakarta,No,27,9/15/2023,S686,No
+O1599,Tablet,Panasonic,Electronics,1628.96,3,4886.88,4.8,Online,Jakarta,Yes,55,1/16/2023,S493,No
+O1600,Tablet,Hp,Electronics,1633.3,9,14699.7,4,Card,Chennai,No,29,5/18/2020,S316,No
+O1601,Washing Machine,Dell,Home Appliance,1860.2,2,3720.4,1.6,Online,Jakarta,Yes,99,9/28/2023,S510,Yes
+O1602,Tablet,Hp,Home Appliance,1388.31,10,13883.1,4.3,Card,Jakarta,No,28,10/20/2023,S980,No
+O1603,Mobile,Apple,Electronics,652.69,10,6526.9,1.5,Card,Mumbai,No,88,8/21/2021,S604,Yes
+O1604,Microwave Oven,Dell,Electronics,1368.35,7,9578.45,2.91973466,Cash,Mumbai,No,93,8/22/2022,S204,No
+O1605,Laptop,Panasonic,Home Appliance,865.84,6,5195.04,2.91973466,Online,Chennai,Yes,61,2/14/2025,S434,Yes
+O1606,Microwave Oven,Hp,Electronics,1564.24,7,10949.68,4,Card,Singapore,Yes,17,1/13/2023,S549,Yes
+O1607,Tv,Dell,Electronics,1549.81,4,6199.24,2.91973466,Card,Jakarta,No,2,5/31/2025,S107,Yes
+O1608,Washing Machine,Panasonic,Home Appliance,690.58,1,690.58,2.7,Cash,Singapore,No,83,12/25/2023,S365,No
+O1609,Microwave Oven,Panasonic,Electronics,845.61,5,4228.05,2.1,Cash,Mumbai,Yes,63,8/18/2020,S190,No
+O1610,Tv,Lg,Electronics,1527.86,4,6111.44,1.9,Cash,Chennai,No,76,12/5/2024,S893,No
+O1611,Tv,Apple,Electronics,2284.12,10,22841.2,3.6,Card,Kuala Lumpur,No,10,3/9/2023,S174,Yes
+O1612,Tv,Panasonic,Electronics,971.06,5,4855.3,3,Cash,Singapore,Yes,78,5/12/2025,S892,Yes
+O1613,Tv,Lg,Electronics,218.04,4,872.16,4.1,Cash,Kuala Lumpur,No,0,1/12/2025,S514,Yes
+O1614,Tablet,Hp,Home Appliance,1971.23,2,3942.46,3,Online,Singapore,No,23,1/2/2024,S172,No
+O1615,Microwave Oven,Lg,Electronics,1898.85,7,13291.95,2.91973466,Card,Kuala Lumpur,No,55,10/26/2020,S441,Yes
+O1616,Microwave Oven,Panasonic,Home Appliance,2662.96,6,15977.76,4.4,Card,Chennai,No,70,8/6/2022,S846,No
+O1617,Washing Machine,Samsung,Home Appliance,2981.34,7,20869.38,1.1,Cash,Kuala Lumpur,No,98,7/8/2024,S142,No
+O1618,Mobile,Dell,Electronics,552.42,10,5524.2,2.6,Card,Chennai,Yes,66,4/15/2020,S733,No
+O1619,Tv,Samsung,Electronics,1464.77,3,4394.31,2.2,Online,Chennai,Yes,5,8/19/2020,S418,No
+O1620,Mobile,Panasonic,Electronics,2329.66,4,9318.64,2.6,Cash,Mumbai,Yes,54,2/24/2022,S550,No
+O1621,Tv,Apple,Electronics,1924.25,9,17318.25,1.1,Online,Mumbai,Yes,65,3/8/2023,S668,Yes
+O1622,Washing Machine,Apple,Electronics,1959.67,6,11758.02,2,Online,Kuala Lumpur,No,88,6/3/2023,S750,Yes
+O1623,Mobile,Hp,Electronics,858.11,3,2574.33,4.8,Cash,Mumbai,No,8,7/22/2020,S957,No
+O1624,Laptop,Dell,Electronics,2678.87,5,13394.35,4.7,Card,Singapore,No,74,10/28/2021,S161,Yes
+O1625,Tv,Dell,Electronics,1914.01,6,11484.06,1.8,Online,Chennai,No,99,2/10/2021,S243,Yes
+O1626,Tv,Apple,Home Appliance,2559.79,5,12798.95,1.1,Online,Kuala Lumpur,No,1,10/15/2024,S509,No
+O1627,Tv,Panasonic,Home Appliance,1075.07,8,8600.56,2.3,Cash,Chennai,Yes,14,4/16/2023,S889,Yes
+O1628,Tv,Lg,Electronics,1992.65,3,5977.95,2.9,Online,Jakarta,Yes,25,9/26/2025,S463,No
+O1629,Microwave Oven,Hp,Home Appliance,548.95,3,1646.85,3.3,Card,Jakarta,Yes,24,2/5/2022,S813,Yes
+O1630,Tablet,Samsung,Electronics,1488.11,8,11904.88,2.1,Online,Jakarta,No,64,8/30/2020,S847,Yes
+O1631,Tv,Panasonic,Home Appliance,2094.3,2,4188.6,3.5,Cash,Kuala Lumpur,Yes,40,12/20/2024,S974,No
+O1632,Tv,Apple,Home Appliance,1606.49,6,9638.94,3.7,Card,Singapore,No,85,3/15/2025,S476,Yes
+O1633,Tablet,Panasonic,Home Appliance,970.25,5,4851.25,1.9,Card,Mumbai,No,84,3/12/2023,S522,No
+O1634,Tablet,Lg,Home Appliance,1996.47,5,9982.35,2,Online,Mumbai,No,18,7/1/2022,S930,Yes
+O1635,Mobile,Apple,Home Appliance,1478.31,10,14783.1,2.7,Card,Mumbai,No,38,2/20/2021,S469,Yes
+O1636,Washing Machine,Hp,Home Appliance,1992.4,10,19924,1.3,Online,Jakarta,Yes,86,5/5/2025,S356,No
+O1637,Washing Machine,Apple,Home Appliance,1926.25,7,13483.75,2,Online,Jakarta,No,31,8/5/2021,S714,No
+O1638,Microwave Oven,Sony,Electronics,998.21,10,9982.1,1.4,Cash,Mumbai,Yes,22,4/3/2022,S302,Yes
+O1639,Tv,Apple,Electronics,2165.67,7,15159.69,2.9,Cash,Chennai,No,90,9/12/2024,S663,Yes
+O1640,Tablet,Samsung,Electronics,1501.84,8,12014.72,2.4,Cash,Singapore,Yes,50,2/20/2021,S897,No
+O1641,Tablet,Sony,Home Appliance,2108.06,6,12648.36,4.8,Cash,Chennai,No,67,3/25/2024,S237,No
+O1642,Mobile,Samsung,Electronics,999.94,7,6999.58,4,Card,Kuala Lumpur,Yes,92,2/1/2023,S838,No
+O1643,Laptop,Panasonic,Electronics,2062.65,9,18563.85,2.91973466,Cash,Chennai,Yes,68,5/14/2021,S898,Yes
+O1644,Washing Machine,Apple,Home Appliance,1724.12,1,1724.12,4.7,Online,Singapore,Yes,47,10/3/2022,S627,No
+O1645,Tv,Lg,Electronics,2126.7,1,2126.7,1.8,Online,Mumbai,No,18,6/21/2022,S930,No
+O1646,Laptop,Samsung,Home Appliance,2269.65,2,4539.3,1.2,Card,Kuala Lumpur,Yes,35,5/2/2020,S386,Yes
+O1647,Laptop,Hp,Electronics,103.57,5,517.85,2.8,Online,Kuala Lumpur,No,22,8/10/2020,S297,No
+O1648,Laptop,Panasonic,Home Appliance,2020.56,1,2020.56,2.91973466,Card,Chennai,Yes,26,1/21/2021,S839,No
+O1649,Washing Machine,Panasonic,Electronics,330.17,8,2641.36,3.4,Online,Mumbai,Yes,64,1/24/2022,S668,Yes
+O1650,Washing Machine,Lg,Home Appliance,860.31,1,860.31,4.6,Cash,Jakarta,Yes,79,7/5/2023,S220,Yes
+O1651,Laptop,Sony,Electronics,1402.56,1,1402.56,4.6,Card,Mumbai,Yes,57,8/11/2020,S203,Yes
+O1652,Microwave Oven,Dell,Home Appliance,2810.58,4,11242.32,2.6,Cash,Mumbai,Yes,1,8/13/2023,S768,No
+O1653,Tv,Sony,Home Appliance,2918.11,9,26262.99,2.91973466,Card,Jakarta,Yes,86,5/7/2023,S812,Yes
+O1654,Washing Machine,Sony,Electronics,829.91,4,3319.64,1.8,Online,Mumbai,Yes,90,12/1/2023,S130,Yes
+O1655,Tv,Apple,Home Appliance,223.89,2,447.78,1,Card,Mumbai,Yes,21,7/28/2021,S318,Yes
+O1656,Laptop,Panasonic,Electronics,1824.62,9,16421.58,3,Card,Mumbai,No,53,1/9/2021,S916,No
+O1657,Laptop,Panasonic,Electronics,2500.55,2,5001.1,3.3,Online,Mumbai,Yes,74,11/3/2023,S331,No
+O1658,Washing Machine,Panasonic,Electronics,535.62,10,5356.2,4.2,Online,Singapore,No,15,8/27/2023,S841,Yes
+O1659,Laptop,Panasonic,Electronics,2516.11,3,7548.33,2.91973466,Cash,Chennai,Yes,7,2/20/2022,S201,Yes
+O1660,Washing Machine,Panasonic,Home Appliance,2830.45,5,14152.25,2.8,Card,Kuala Lumpur,Yes,65,7/3/2024,S686,Yes
+O1661,Laptop,Dell,Electronics,2784.4,1,2784.4,4,Card,Kuala Lumpur,No,75,11/1/2021,S488,Yes
+O1662,Mobile,Panasonic,Electronics,2329.46,7,16306.22,1.4,Cash,Jakarta,No,71,11/28/2021,S432,Yes
+O1663,Tablet,Dell,Electronics,1996.63,4,7986.52,1.7,Card,Kuala Lumpur,No,79,2/16/2023,S929,Yes
+O1664,Laptop,Panasonic,Home Appliance,2016.43,6,12098.58,2.91973466,Card,Chennai,Yes,42,8/11/2020,S387,No
+O1665,Microwave Oven,Apple,Home Appliance,311.42,8,2491.36,4.3,Online,Kuala Lumpur,No,17,4/17/2024,S320,No
+O1666,Laptop,Lg,Home Appliance,2142.6,8,17140.8,1.3,Cash,Jakarta,No,95,11/17/2021,S100,No
+O1667,Laptop,Apple,Home Appliance,151.61,1,151.61,3.7,Cash,Mumbai,Yes,68,12/14/2025,S115,No
+O1668,Washing Machine,Apple,Home Appliance,665.96,5,3329.8,1.2,Online,Mumbai,No,11,7/14/2020,S794,No
+O1669,Tv,Panasonic,Electronics,1884.56,5,9422.8,4.4,Card,Kuala Lumpur,Yes,58,11/15/2020,S991,No
+O1670,Washing Machine,Apple,Electronics,2185.12,3,6555.36,3.8,Card,Chennai,Yes,80,9/25/2023,S719,Yes
+O1671,Mobile,Dell,Home Appliance,2665.17,2,5330.34,1.1,Online,Mumbai,No,39,5/7/2020,S489,Yes
+O1672,Tablet,Panasonic,Electronics,548.07,10,5480.7,2.5,Card,Mumbai,No,68,12/2/2020,S123,No
+O1673,Microwave Oven,Panasonic,Home Appliance,1989.92,4,7959.68,2.91973466,Cash,Singapore,Yes,8,7/29/2021,S969,Yes
+O1674,Microwave Oven,Panasonic,Home Appliance,911.48,3,2734.44,4.5,Online,Jakarta,Yes,32,5/20/2025,S492,No
+O1675,Tablet,Lg,Electronics,1949.52,7,13646.64,1,Card,Jakarta,No,65,1/28/2023,S322,No
+O1676,Laptop,Panasonic,Electronics,1959.45,2,3918.9,2.91973466,Cash,Chennai,Yes,68,3/6/2022,S581,Yes
+O1677,Mobile,Hp,Electronics,166.79,7,1167.53,1.8,Cash,Mumbai,Yes,47,12/10/2024,S224,Yes
+O1678,Tablet,Panasonic,Electronics,2845.5,9,25609.5,3.1,Card,Mumbai,Yes,54,4/7/2023,S546,Yes
+O1679,Mobile,Lg,Home Appliance,1455.05,2,2910.1,2,Online,Kuala Lumpur,Yes,31,8/14/2023,S841,No
+O1680,Mobile,Panasonic,Electronics,658.56,6,3951.36,1.1,Cash,Kuala Lumpur,Yes,100,7/10/2022,S255,Yes
+O1681,Mobile,Panasonic,Home Appliance,984.95,3,2954.85,4.2,Card,Jakarta,Yes,40,8/25/2021,S928,Yes
+O1682,Laptop,Panasonic,Electronics,179.83,10,1798.3,2.91973466,Card,Chennai,Yes,8,5/30/2022,S804,No
+O1683,Laptop,Lg,Electronics,1616.19,9,14545.71,2.3,Online,Mumbai,Yes,15,3/16/2024,S211,No
+O1684,Tv,Samsung,Electronics,2617.93,10,26179.3,4.8,Online,Singapore,No,14,8/8/2025,S553,Yes
+O1685,Laptop,Hp,Electronics,1574.34,6,9446.04,1.1,Online,Singapore,Yes,64,8/14/2020,S556,Yes
+O1686,Microwave Oven,Lg,Home Appliance,708.94,2,1417.88,4,Card,Singapore,Yes,29,1/26/2022,S173,No
+O1687,Laptop,Panasonic,Electronics,935.3,4,3741.2,2.91973466,Cash,Chennai,Yes,35,4/7/2020,S298,Yes
+O1688,Laptop,Panasonic,Electronics,193.72,3,581.16,1.9,Card,Kuala Lumpur,Yes,79,9/9/2025,S281,Yes
+O1689,Laptop,Panasonic,Electronics,422.92,8,3383.36,4.9,Cash,Chennai,Yes,42,6/30/2021,S740,No
+O1690,Mobile,Sony,Electronics,1486.62,2,2973.24,1.5,Online,Mumbai,Yes,5,2/26/2021,S686,Yes
+O1691,Washing Machine,Panasonic,Electronics,1572.7,3,4718.1,1.6,Online,Chennai,No,38,4/4/2024,S700,Yes
+O1692,Tv,Lg,Home Appliance,1086.07,1,1086.07,4.6,Card,Singapore,Yes,57,2/19/2020,S850,Yes
+O1693,Laptop,Sony,Home Appliance,1513.54,9,13621.86,1.2,Online,Kuala Lumpur,No,39,4/12/2025,S132,No
+O1694,Tablet,Apple,Electronics,2652.52,1,2652.52,2.4,Card,Singapore,Yes,20,3/13/2021,S123,Yes
+O1695,Microwave Oven,Panasonic,Electronics,980.67,3,2942.01,2.4,Online,Kuala Lumpur,No,95,10/9/2023,S441,No
+O1696,Laptop,Panasonic,Electronics,1502.7,9,13524.3,2.91973466,Online,Chennai,Yes,81,5/22/2025,S133,Yes
+O1697,Washing Machine,Samsung,Home Appliance,2562.94,7,17940.58,2.6,Cash,Chennai,Yes,70,4/6/2024,S660,Yes
+O1698,Mobile,Apple,Home Appliance,1088.38,10,10883.8,3.5,Card,Chennai,Yes,97,10/7/2025,S694,Yes
+O1699,Laptop,Hp,Electronics,1265.86,5,6329.3,1.3,Card,Mumbai,No,65,8/25/2022,S313,No
+O1672,Tablet,Panasonic,Electronics,548.07,10,5480.7,2.5,Card,Mumbai,No,68,12/2/2020,S123,No
+O1032,Laptop,Panasonic,Home Appliance,870.82,7,6095.74,2.91973466,Cash,Chennai,Yes,66,10/16/2025,S102,No
+O1411,Microwave Oven,Dell,Electronics,972.81,7,6809.67,4.1,Cash,Jakarta,No,4,1/31/2024,S891,No
+O1399,Laptop,Panasonic,Electronics,1109.79,1,1109.79,2.91973466,Cash,Chennai,Yes,10,7/7/2020,S290,Yes
+O1676,Washing Machine,Apple,Electronics,1959.45,2,3918.9,4.3,Cash,Kuala Lumpur,No,68,3/6/2022,S581,Yes
+O1597,Laptop,Panasonic,Electronics,2533.78,3,7601.34,2.91973466,Online,Chennai,Yes,75,9/17/2023,S436,Yes
+O1286,Mobile,Sony,Home Appliance,2804.29,6,16825.74,5,Cash,Kuala Lumpur,Yes,42,5/20/2022,S109,No
